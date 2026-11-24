@@ -6,6 +6,9 @@
     "seen-old": "an older rota, seen but not processed; past, so never calendared"
   },
   "files": [
+    {"id": "18CE2SJTawZbIAJB8e_72RAYlhLmp6EK-", "title": "6560bac7-e080-429a-bc89-6a1ac6b66abf.jpg", "week": "2026-11-27", "status": "calendared",
+     "events": {"2026-11-27-dayoff": "bul8esn8mi2a1otrjk6hfmitng", "2026-11-28-dayoff": "t5eqdf1iihgbl2t6nk072arh74", "2026-11-29-dayoff": "2nctmu49klmr4qul6hlrapiupc", "2026-11-30-dayoff": "ucbcklnapauh2jg52rhan18fak", "2026-12-01": "jsamn6d52hbej5um0euf66ips8", "2026-12-02": "oqa39u954kugm1a23mvj0avvr4", "2026-12-03-dayoff": "70ktopscd104bfkt46n130e974"},
+     "note": "NOV 2026 printed; Tue 01-Thu 03 are Dec. Will's Tue shift has unknown code 'int' (possibly intermission, unconfirmed). DM Wed/Thu printed without names"},
     {"id": "1RwfWLsLYCoTXil9tYGmRaBWaiAREdEAu", "title": "09eda247-4c9a-42a4-b748-f3f0fce6f30e.jpg", "week": "2026-11-20", "status": "calendared",
      "events": {"2026-11-20": "uhgbth0fdbnkgn3916llh28sis", "2026-11-21": "t7pg6hljdldhu2ef4l5cjv5m8g", "2026-11-22": "mcnd2qhlhpfb0rvip1t41629m8", "2026-11-23-dayoff": "isgmdp317aiv6u91n5eh7leh2k", "2026-11-24-dayoff": "ufgpfg5g4vkngtj41t4qchma44", "2026-11-25": "sj3tp32prstii815jd7qputgmc", "2026-11-26": "vnh3ijbqrkfc2tv2rt9bcubmio"},
      "note": "NOV 2026 printed, day numbers hand-corrected. Wed 25 read through glare; Will confirmed. Mon 23 day-off event added on Will's say-so with Ben's '+' left as 'another area, not on the rota yet' (only other Ben that day is Base 17:00-20:30, not linked)"},
