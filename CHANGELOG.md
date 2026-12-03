@@ -174,6 +174,6 @@ Updates that changed how the system works get a post on Searu (code `mg`). Quest
 **Changed:**
 - **New rule** in `CALENDAR.md`: on a day off with a staff meeting, that day's gym instance moves to start 30 minutes after the meeting ends and keeps its length. It doesn't need a yes. If the new slot clashes, it asks instead.
 - **Settings:** `calendar.gym_after_day_off_meeting_minutes` (30) and `calendar.walk_work_to_gym_minutes` (10) in `config.json`.
-- **Applied:** Tue 8 Dec (9 AM meeting) gym moved from 06:30–08:00 to 10:30–12:00.
+- **Not applied yet:** Tue 8 Dec (9 AM meeting) would move from 06:30–08:00 to 10:30–12:00. That's waiting for Will's yes.
 - **Skill:** the calendar section of do-my-rota now includes the rule.
 **Searu:** mg-21
