@@ -1,0 +1,408 @@
+{
+ "week_commencing": "2026-12-04",
+ "source": "Drive 260e9c54-4e9d-48c0-aaa9-042217c59751.jpg (header prints NOV and 2026, but FRI 04 follows on from w/c 27 Nov and 4 Nov 2026 is a Wednesday, so dates are 4-10 Dec. Name printed as 'Will'. Printed '=' read as '-' (Box Tue 13:00=20:30, Bar Fri 16:30=23:00). Codes kept as printed: Box Sat 'Nigel opera int', EEAAO Sat 'Gracie inc com'. 'Olivia/Jess' kept as printed. Handwritten 'staff meetings 9am' in Tue 08 Base cell; no end time, not added yet. Base ignored (Fri Ben 18:00-00:00, Sat Ben 14:30-23:30, Sun Ben 16:00-22:30))",
+ "shifts": [
+  {
+   "date": "2026-12-04",
+   "start": "12:00",
+   "end": "21:00",
+   "role": "Bar",
+   "note": "",
+   "dm": [
+    {
+     "name": "Lila",
+     "start": "08:30",
+     "end": "16:30"
+    },
+    {
+     "name": "Jack",
+     "start": "16:00",
+     "end": "00:00"
+    }
+   ],
+   "team": [
+    {
+     "name": "Olivia/Jess",
+     "start": "08:30",
+     "end": "16:30"
+    },
+    {
+     "name": "Louis",
+     "start": "10:30",
+     "end": "16:00"
+    },
+    {
+     "name": "Lottie",
+     "start": "10:30",
+     "end": "18:00"
+    },
+    {
+     "name": "Grace",
+     "start": "16:00",
+     "end": "23:00"
+    },
+    {
+     "name": "Gracie",
+     "start": "16:30",
+     "end": "23:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "start": "12:00",
+   "end": "21:00",
+   "role": "Bar",
+   "note": "",
+   "dm": [
+    {
+     "name": "Lila",
+     "start": "08:30",
+     "end": "16:30"
+    },
+    {
+     "name": "Jack",
+     "start": "15:30",
+     "end": "23:30"
+    }
+   ],
+   "team": [
+    {
+     "name": "Olivia/Jess",
+     "start": "09:00",
+     "end": "16:30"
+    },
+    {
+     "name": "Jake",
+     "start": "10:30",
+     "end": "16:00"
+    },
+    {
+     "name": "Lottie",
+     "start": "11:00",
+     "end": "20:00"
+    },
+    {
+     "name": "Giovine",
+     "start": "16:00",
+     "end": "23:00"
+    },
+    {
+     "name": "Louise",
+     "start": "16:30",
+     "end": "23:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "start": "12:00",
+   "end": "20:30",
+   "role": "Bar",
+   "note": "",
+   "dm": [
+    {
+     "name": "Richard",
+     "start": "08:30",
+     "end": "16:30"
+    },
+    {
+     "name": "Danny",
+     "start": "14:45",
+     "end": "22:45"
+    }
+   ],
+   "team": [
+    {
+     "name": "Kieran",
+     "start": "09:30",
+     "end": "17:00"
+    },
+    {
+     "name": "Giovine",
+     "start": "10:30",
+     "end": "15:00"
+    },
+    {
+     "name": "Grace",
+     "start": "10:30",
+     "end": "18:30"
+    },
+    {
+     "name": "Beth",
+     "start": "15:00",
+     "end": "22:00"
+    },
+    {
+     "name": "Louise",
+     "start": "17:00",
+     "end": "22:00"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "start": "08:30",
+   "end": "17:00",
+   "role": "Bar",
+   "note": "DELS",
+   "dm": [
+    {
+     "name": "Jack",
+     "start": "07:30",
+     "end": "15:30"
+    },
+    {
+     "name": "Danny",
+     "start": "14:30",
+     "end": "22:30"
+    }
+   ],
+   "team": [
+    {
+     "name": "Giovine",
+     "start": "10:00",
+     "end": "15:00"
+    },
+    {
+     "name": "Grace",
+     "start": "10:30",
+     "end": "18:00"
+    },
+    {
+     "name": "Kieran",
+     "start": "12:00",
+     "end": "20:00"
+    },
+    {
+     "name": "Beth",
+     "start": "15:00",
+     "end": "22:00"
+    },
+    {
+     "name": "Louise",
+     "start": "17:00",
+     "end": "22:00"
+    }
+   ]
+  }
+ ],
+ "days_off": [
+  {
+   "date": "2026-12-06",
+   "dm": [
+    {
+     "name": "Lila",
+     "start": "08:30",
+     "end": "16:30"
+    },
+    {
+     "name": "Jack",
+     "start": "14:30",
+     "end": "22:30"
+    }
+   ],
+   "team": [
+    {
+     "name": "Olivia",
+     "start": "08:30",
+     "end": "16:30",
+     "note": "SR"
+    },
+    {
+     "name": "Jess",
+     "start": "08:30",
+     "end": "16:00",
+     "note": "DC"
+    },
+    {
+     "name": "Kieran",
+     "start": "08:30",
+     "end": "17:00"
+    },
+    {
+     "name": "Gracie",
+     "start": "12:00",
+     "end": "20:00"
+    },
+    {
+     "name": "Lottie",
+     "start": "13:00",
+     "end": "22:00"
+    },
+    {
+     "name": "Grace",
+     "start": "16:30",
+     "end": "22:00"
+    }
+   ],
+   "areas": {
+    "Admin": [],
+    "Usher": [
+     {
+      "name": "Louise",
+      "start": "10:00",
+      "end": "18:00"
+     },
+     {
+      "name": "Jake",
+      "start": "18:00",
+      "end": "22:30"
+     }
+    ],
+    "Box": [
+     {
+      "name": "Myles",
+      "start": "10:00",
+      "end": "20:00"
+     }
+    ],
+    "EEAAO": [],
+    "Base": []
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "dm": [
+    {
+     "name": "Lila",
+     "start": "08:30",
+     "end": "16:30"
+    },
+    {
+     "name": "Jack",
+     "start": "14:30",
+     "end": "22:30"
+    }
+   ],
+   "team": [
+    {
+     "name": "Beth",
+     "start": "08:30",
+     "end": "16:30",
+     "note": "DC"
+    },
+    {
+     "name": "Myles",
+     "start": "08:30",
+     "end": "15:00",
+     "note": "DC"
+    },
+    {
+     "name": "Louis",
+     "start": "10:30",
+     "end": "18:00"
+    },
+    {
+     "name": "Ben",
+     "start": "12:00",
+     "end": "20:30"
+    },
+    {
+     "name": "Jake",
+     "start": "16:30",
+     "end": "22:00"
+    },
+    {
+     "name": "Olivia/Jess",
+     "start": "15:00",
+     "end": "22:00"
+    }
+   ],
+   "areas": {
+    "Admin": [
+     {
+      "name": "Cath"
+     }
+    ],
+    "Usher": [
+     {
+      "name": "Lottie",
+      "start": "13:15",
+      "end": "22:30"
+     }
+    ],
+    "Box": [
+     {
+      "name": "Gracie",
+      "start": "13:00",
+      "end": "21:00"
+     }
+    ],
+    "EEAAO": [],
+    "Base": []
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "dm": [
+    {
+     "name": "Danny",
+     "start": "08:30",
+     "end": "16:30"
+    },
+    {
+     "name": "Lila",
+     "start": "14:30",
+     "end": "22:30"
+    }
+   ],
+   "team": [
+    {
+     "name": "Beth",
+     "start": "08:30",
+     "end": "15:00",
+     "note": "DC"
+    },
+    {
+     "name": "Giovine",
+     "start": "10:30",
+     "end": "15:00"
+    },
+    {
+     "name": "Myles",
+     "start": "10:30",
+     "end": "18:00"
+    },
+    {
+     "name": "Louis",
+     "start": "12:00",
+     "end": "21:00"
+    },
+    {
+     "name": "Gracie",
+     "start": "15:00",
+     "end": "22:00"
+    },
+    {
+     "name": "Olivia",
+     "start": "15:00",
+     "end": "22:00"
+    }
+   ],
+   "areas": {
+    "Admin": [
+     {
+      "name": "Cath"
+     }
+    ],
+    "Usher": [
+     {
+      "name": "Ant",
+      "start": "13:15",
+      "end": "22:30"
+     }
+    ],
+    "Box": [
+     {
+      "name": "Jake",
+      "start": "13:00",
+      "end": "20:30"
+     }
+    ],
+    "EEAAO": [],
+    "Base": []
+   }
+  }
+ ]
+}

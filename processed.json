@@ -6,6 +6,9 @@
     "seen-old": "an older rota, seen but not processed; past, so never calendared"
   },
   "files": [
+    {"id": "1g5ozQIZ9aifm4EGtH1kcIQH2JNfxcRVy", "title": "260e9c54-4e9d-48c0-aaa9-042217c59751.jpg", "week": "2026-12-04", "status": "calendared",
+     "events": {"2026-12-04": "30qskkuc3rka08pmplvgb3bn9c", "2026-12-05": "u626cpujsdkr51cajiosk01sjo", "2026-12-06-dayoff": "6al2jg05gpftu5tvv5dbvm4o2s", "2026-12-07-dayoff": "o71s45d9jj21k2bvknce7l57ag", "2026-12-08-dayoff": "l04fl6mp2im7jp5o8s1c28oja8", "2026-12-09": "250ehle6uheltjuu9ehv4qpvbc", "2026-12-10": "g8a2dfj1l41ug1f45s1asri0fc"},
+     "note": "Header prints NOV but follows on from w/c 27 Nov, so 4-10 Dec. Name printed 'Will'. Handwritten 'staff meetings 9am' on Tue 08 Dec (day off) not calendared yet: end time unknown, waiting on Will"},
     {"id": "18CE2SJTawZbIAJB8e_72RAYlhLmp6EK-", "title": "6560bac7-e080-429a-bc89-6a1ac6b66abf.jpg", "week": "2026-11-27", "status": "calendared",
      "events": {"2026-11-27-dayoff": "bul8esn8mi2a1otrjk6hfmitng", "2026-11-28-dayoff": "t5eqdf1iihgbl2t6nk072arh74", "2026-11-29-dayoff": "2nctmu49klmr4qul6hlrapiupc", "2026-11-30-dayoff": "ucbcklnapauh2jg52rhan18fak", "2026-12-01": "jsamn6d52hbej5um0euf66ips8", "2026-12-02": "oqa39u954kugm1a23mvj0avvr4", "2026-12-03-dayoff": "70ktopscd104bfkt46n130e974"},
      "note": "NOV 2026 printed; Tue 01-Thu 03 are Dec. Will's Tue shift has unknown code 'int' (possibly intermission, unconfirmed). DM Wed/Thu printed without names"},
