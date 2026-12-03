@@ -43,6 +43,8 @@
     ],
     "keep_doubled_calendars": "Will keeps both UK holiday calendars on purpose (3 Dec 2026). Don't flag the doubled holidays.",
     "clash_buffer_minutes": 15,
+    "walk_work_to_gym_minutes": 10,
+    "gym_after_day_off_meeting_minutes": 30,
     "default_add_minutes": 60,
     "add_tag": "Added by Mālgefēran (calendar).",
     "reserved_color_ids": {

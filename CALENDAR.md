@@ -48,6 +48,16 @@ Compare every upcoming event against Will's **shifts** and **staff meetings**:
 
 Report each clash in one line: what clashes, with which shift, and by how much. **Never move anything to fix a clash.** Suggest a fix and wait.
 
+### Day off with a staff meeting: move the gym
+
+On a **day off** with a staff meeting (a red "STAFF MEETING" rota event), that day's gym session moves to start `calendar.gym_after_day_off_meeting_minutes` (30) after the meeting ends. It keeps the same length. The 30 minutes covers the walk from Picture House to the gym (`calendar.walk_work_to_gym_minutes`, about 10). For example, a 09:00–10:00 meeting moves the gym to 10:30–12:00.
+
+- Move **that one instance only**, never the series.
+- Will approved this rule, so it doesn't need a yes each time. It runs after every rota run and on command.
+- If the new slot clashes with anything other than the "Day off – who's in" placeholder, don't move it. Show the clash and ask.
+- If the meeting is cancelled or moved, put the gym back to its usual 06:30–08:00, or re-time it from the new meeting.
+- Working days with a meeting are unchanged.
+
 ## 3. Colouring (on command, and after every rota run)
 
 Match each upcoming event without a rota tag to a category in `calendar.categories` (title, then location, then description; first match wins), and set its `colorId`. Recurring events: colour the whole series, not single instances. This also recolours the series' past instances, which is fine: colour is the one change allowed to reach back. If an event already has a colour Will set by hand that doesn't match its category, ask before changing it.
