@@ -6,7 +6,7 @@
     "end": "2026-12-04T21:00:00",
     "colorId": "3",
     "location": "",
-    "description": "You: 12:00–21:00 (9h 00m) · week total 35h 00m\n\nDM: Lila 08:30–16:30 → Jack 16:00–00:00\n\nOPENING bar (start 08:00–10:30)\n• Olivia/Jess 08:30–16:30\n• Louis 10:30–16:00\n• Lottie 10:30–18:00\n\nCLOSING bar (start 14:00 or later)\n• Grace 16:00–23:00\n• Gracie 16:30–23:00\n\nAdded by rota-calendar."
+    "description": "You: 12:00–21:00 (9h 00m) · week total 36h 00m\n\nDM: Lila 08:30–16:30 → Jack 16:00–00:00\n\nOPENING bar (start 08:00–10:30)\n• Olivia/Jess 08:30–16:30\n• Louis 10:30–16:00\n• Lottie 10:30–18:00\n\nCLOSING bar (start 14:00 or later)\n• Grace 16:00–23:00\n• Gracie 16:30–23:00\n\nAdded by rota-calendar."
   },
   {
     "kind": "shift",
@@ -15,7 +15,7 @@
     "end": "2026-12-05T21:00:00",
     "colorId": "3",
     "location": "",
-    "description": "You: 12:00–21:00 (9h 00m) · week total 35h 00m\n\nDM: Lila 08:30–16:30 → Jack 15:30–23:30\n\nOPENING bar (start 08:00–10:30)\n• Olivia/Jess 09:00–16:30\n• Jake 10:30–16:00\n\nMID\n• Lottie 11:00–20:00\n\nCLOSING bar (start 14:00 or later)\n• Giovine 16:00–23:00\n• Louise 16:30–23:00\n\nAdded by rota-calendar."
+    "description": "You: 12:00–21:00 (9h 00m) · week total 36h 00m\n\nDM: Lila 08:30–16:30 → Jack 15:30–23:30\n\nOPENING bar (start 08:00–10:30)\n• Olivia/Jess 09:00–16:30\n• Jake 10:30–16:00\n\nMID\n• Lottie 11:00–20:00\n\nCLOSING bar (start 14:00 or later)\n• Giovine 16:00–23:00\n• Louise 16:30–23:00\n\nAdded by rota-calendar."
   },
   {
     "kind": "dayoff",
@@ -36,13 +36,22 @@
     "description": "Day off. This isn't a shift and isn't counted in your hours.\n\nDM: Lila 08:30–16:30 → Jack 14:30–22:30\n\nOPENING bar (start 08:00–10:30)\n• Beth 08:30–16:30 (DC – deep clean)\n• Myles 08:30–15:00 (DC – deep clean)\n• Louis 10:30–18:00\n\nMID\n• Ben 12:00–20:30\n\nCLOSING bar (start 14:00 or later)\n• Olivia/Jess 15:00–22:00\n• Jake 16:30–22:00\n\nELSEWHERE IN THE BUILDING\nAdmin\n• Cath\nUsher\n• Lottie 13:15–22:30\nBox\n• Gracie 13:00–21:00\n\nAdded by rota-calendar."
   },
   {
+    "kind": "meeting",
+    "summary": "Staff meeting",
+    "start": "2026-12-08T09:00:00",
+    "end": "2026-12-08T10:00:00",
+    "colorId": "9",
+    "location": "",
+    "description": "Added by rota-calendar."
+  },
+  {
     "kind": "dayoff",
     "summary": "Day off – who's in",
     "start": "2026-12-08T12:00:00",
     "end": "2026-12-08T13:00:00",
     "colorId": "2",
     "location": "",
-    "description": "Day off. This isn't a shift and isn't counted in your hours.\n\nDM: Danny 08:30–16:30 → Lila 14:30–22:30\n\nOPENING bar (start 08:00–10:30)\n• Beth 08:30–15:00 (DC – deep clean)\n• Giovine 10:30–15:00\n• Myles 10:30–18:00\n\nMID\n• Louis 12:00–21:00\n\nCLOSING bar (start 14:00 or later)\n• Gracie 15:00–22:00\n• Olivia 15:00–22:00\n\nELSEWHERE IN THE BUILDING\nAdmin\n• Cath\nUsher\n• Ant 13:15–22:30\nBox\n• Jake 13:00–20:30\n\nAdded by rota-calendar."
+    "description": "Day off. This isn't a shift and isn't counted in your hours.\nStaff meeting: 09:00–10:00 (see the blue event)\n\nDM: Danny 08:30–16:30 → Lila 14:30–22:30\n\nOPENING bar (start 08:00–10:30)\n• Beth 08:30–15:00 (DC – deep clean)\n• Giovine 10:30–15:00\n• Myles 10:30–18:00\n\nMID\n• Louis 12:00–21:00\n\nCLOSING bar (start 14:00 or later)\n• Gracie 15:00–22:00\n• Olivia 15:00–22:00\n\nELSEWHERE IN THE BUILDING\nAdmin\n• Cath\nUsher\n• Ant 13:15–22:30\nBox\n• Jake 13:00–20:30\n\nAdded by rota-calendar."
   },
   {
     "kind": "shift",
@@ -51,7 +60,7 @@
     "end": "2026-12-09T20:30:00",
     "colorId": "3",
     "location": "",
-    "description": "You: 12:00–20:30 (8h 30m) · week total 35h 00m\n\nDM: Richard 08:30–16:30 → Danny 14:45–22:45\n\nOPENING bar (start 08:00–10:30)\n• Kieran 09:30–17:00\n• Giovine 10:30–15:00\n• Grace 10:30–18:30\n\nCLOSING bar (start 14:00 or later)\n• Beth 15:00–22:00\n• Louise 17:00–22:00\n\nAdded by rota-calendar."
+    "description": "You: 12:00–20:30 (8h 30m) · week total 36h 00m\n\nDM: Richard 08:30–16:30 → Danny 14:45–22:45\n\nOPENING bar (start 08:00–10:30)\n• Kieran 09:30–17:00\n• Giovine 10:30–15:00\n• Grace 10:30–18:30\n\nCLOSING bar (start 14:00 or later)\n• Beth 15:00–22:00\n• Louise 17:00–22:00\n\nAdded by rota-calendar."
   },
   {
     "kind": "shift",
@@ -60,6 +69,6 @@
     "end": "2026-12-10T17:00:00",
     "colorId": "3",
     "location": "",
-    "description": "You: 08:30–17:00 (8h 30m) · week total 35h 00m\nYour task: DELS – deliveries\n\nDM: Jack 07:30–15:30 → Danny 14:30–22:30\n\nOPENING bar (start 08:00–10:30)\n• Giovine 10:00–15:00\n• Grace 10:30–18:00\n\nMID\n• Kieran 12:00–20:00\n\nCLOSING bar (start 14:00 or later)\n• Beth 15:00–22:00\n• Louise 17:00–22:00\n\nAdded by rota-calendar."
+    "description": "You: 08:30–17:00 (8h 30m) · week total 36h 00m\nYour task: DELS – deliveries\n\nDM: Jack 07:30–15:30 → Danny 14:30–22:30\n\nOPENING bar (start 08:00–10:30)\n• Giovine 10:00–15:00\n• Grace 10:30–18:00\n\nMID\n• Kieran 12:00–20:00\n\nCLOSING bar (start 14:00 or later)\n• Beth 15:00–22:00\n• Louise 17:00–22:00\n\nAdded by rota-calendar."
   }
 ]

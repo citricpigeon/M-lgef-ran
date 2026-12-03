@@ -1,6 +1,6 @@
 {
  "week_commencing": "2026-12-04",
- "source": "Drive 260e9c54-4e9d-48c0-aaa9-042217c59751.jpg (header prints NOV and 2026, but FRI 04 follows on from w/c 27 Nov and 4 Nov 2026 is a Wednesday, so dates are 4-10 Dec. Name printed as 'Will'. Printed '=' read as '-' (Box Tue 13:00=20:30, Bar Fri 16:30=23:00). Codes kept as printed: Box Sat 'Nigel opera int', EEAAO Sat 'Gracie inc com'. 'Olivia/Jess' kept as printed. Handwritten 'staff meetings 9am' in Tue 08 Base cell; no end time, not added yet. Base ignored (Fri Ben 18:00-00:00, Sat Ben 14:30-23:30, Sun Ben 16:00-22:30))",
+ "source": "Drive 260e9c54-4e9d-48c0-aaa9-042217c59751.jpg (header prints NOV and 2026, but FRI 04 follows on from w/c 27 Nov and 4 Nov 2026 is a Wednesday, so dates are 4-10 Dec. Name printed as 'Will'. Printed '=' read as '-' (Box Tue 13:00=20:30, Bar Fri 16:30=23:00). Codes kept as printed: Box Sat 'Nigel opera int', EEAAO Sat 'Gracie inc com'. 'Olivia/Jess' kept as printed. Handwritten 'staff meetings 9am' in Tue 08 Base cell; no end time printed; 1 hour per Will (meetings usually last an hour and are paid). Base ignored (Fri Ben 18:00-00:00, Sat Ben 14:30-23:30, Sun Ben 16:00-22:30))",
  "shifts": [
   {
    "date": "2026-12-04",
@@ -403,6 +403,14 @@
     "EEAAO": [],
     "Base": []
    }
+  }
+ ],
+ "meetings": [
+  {
+   "date": "2026-12-08",
+   "start": "09:00",
+   "end": "10:00",
+   "title": "Staff meeting"
   }
  ]
 }
