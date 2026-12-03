@@ -23,4 +23,4 @@ Questions and routine rota runs go in the changelog only if they changed somethi
 
 This project is published on Searu (citricpigeon/Searu, `C:\Projects\Searu Portfolio`). Its project id is `malgeferan` and its post code is `mg`.
 
-Every change to how the system works gets a post there: `src/content/blog/YYYY-MM-DD-mg-NN-<slug>.md`, built from `docs/post-template.md`. Use skill names from `docs/skills.md`, set `project: malgeferan`, and start with `draft: true`. Will reviews each post before it's published.
+Every change to how the system works gets a post there, **except anything about Will's religious observances, which never gets posted**: `src/content/blog/YYYY-MM-DD-mg-NN-<slug>.md`, built from `docs/post-template.md`. Use skill names from `docs/skills.md`, set `project: malgeferan`, and start with `draft: true`. Will reviews each post before it's published.

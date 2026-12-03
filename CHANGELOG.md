@@ -184,4 +184,4 @@ Updates that changed how the system works get a post on Searu (code `mg`). Quest
 - **New rule** in `CALENDAR.md` for religious observances: sundown on days off, a reminder before the shift on work days, Friday before sundown, Saturday at nightfall, and provisional at sundown when there's no rota. Provisional events are re-timed after every rota run without needing a yes.
 - **Applied:** Hanukkah, 4–11 Dec 2026. Nights 1, 2, 6 and 7 are before shifts, nights 3–5 are at sundown, and night 8 (Fri 11) is provisional at sundown. All are Basil. Sundown and nightfall were calculated for York.
 - **Settings:** "hanukkah", "shabbat" and "religious" added to the Family & home category.
-**Searu:** not drafted yet. Will to decide whether to post it, since it's personal.
+**Searu:** none. Will chose not to post it (personal).
