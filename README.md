@@ -15,7 +15,7 @@ Mālgefēran does it for me:
 5. **It builds the outputs:**
    - a table of my shifts and the week's hours
    - a purple Google Calendar event for each shift, showing the duty manager and who's opening and closing the bar
-   - a light green **"Day off – who's in"** event (12:00–13:00) on each day I'm not working, showing the DM, the bar team and everyone else in the building with their times. It isn't counted in my hours.
+   - a teal **"Day off – who's in"** event (12:00–13:00) on each day I'm not working, showing the DM, the bar team and everyone else in the building with their times. It isn't counted in my hours.
    - an `.ics` file that works in any other calendar (Apple, Outlook)
 6. **It saves the week** to this repo, so there's a running record of every rota.
 7. **It goes dormant.** Nothing runs between photos.
@@ -106,7 +106,7 @@ Found by testing on 18 real rotas:
 | Hours | Clock-on to clock-off (breaks don't matter) |
 | Codes | SR, DC, BL and + written out in full; ST and & not known yet |
 | Staff meetings | Google colour 11 (Tomato, red), titled like "9 AM STAFF MEETING", 1 hour if no end printed, paid and counted in hours |
-| Days off | "Day off – who's in", 12:00–13:00, Google colour 2 (Sage, light green), busy, not counted |
+| Days off | "Day off – who's in", 12:00–13:00, Google colour 7 (Peacock, teal; was Sage until 3 Dec 2026), busy, not counted |
 
 ## Status
 
@@ -134,8 +134,8 @@ A related noun, *ġefēra*, means "companion" or "comrade", so the name also car
 Since 3 Dec 2026, Mālgefēran does a second job. The rota side is unchanged; this sits on top of it. Steps are in `CALENDAR.md`, settings under `calendar` in `config.json`.
 
 - **Tidy-ups:** finds duplicates, doubled calendars, repeating events that should have ended, and invites I haven't answered.
-- **Clash checks:** flags anything that overlaps a shift or a staff meeting, or leaves under 30 minutes either side of one. It runs after every rota run too.
-- **Colour everything:** every event gets a colour by category (gym, appointments, family, social…). Purple, light green and red stay reserved for the rota.
+- **Clash checks:** flags anything that overlaps a shift or a staff meeting, or leaves under 15 minutes either side of one. It runs after every rota run too.
+- **Colour everything:** every event gets a colour by category (gym, appointments, family, social…). Purple, teal and red stay reserved for the rota.
 - **Plain-words adds:** "dentist Tues 3pm" becomes an event in the right colour, checked for clashes first.
 
 It can recolour anything on its own. Moving, editing, deleting or answering invites waits for my yes.

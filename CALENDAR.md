@@ -48,9 +48,9 @@ Report each clash in one line: what clashes, with which shift, and by how much. 
 
 ## 3. Colouring (on command, and after every rota run)
 
-Match each upcoming event without a rota tag to a category in `calendar.categories` (title, then location, then description; first match wins), and set its `colorId`. Recurring events: colour the whole series, not single instances. If an event already has a colour Will set by hand that doesn't match its category, ask before changing it.
+Match each upcoming event without a rota tag to a category in `calendar.categories` (title, then location, then description; first match wins), and set its `colorId`. Recurring events: colour the whole series, not single instances. This also recolours the series' past instances, which is fine: colour is the one change allowed to reach back. If an event already has a colour Will set by hand that doesn't match its category, ask before changing it.
 
-Reserved colours, never used for anything else: **3 Grape** (shifts), **2 Sage** (day off), **11 Tomato** (staff meetings).
+Reserved colours, never used for anything else: **3 Grape** (shifts), **7 Peacock** (day off), **11 Tomato** (staff meetings).
 
 ## 4. Plain-words adds (on command)
 

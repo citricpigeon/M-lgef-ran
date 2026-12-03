@@ -152,3 +152,11 @@ Updates that changed how the system works get a post on Searu (code `mg`). Quest
 - **Skill:** do-my-rota now also triggers for calendar requests and points to `CALENDAR.md`.
 - Nothing in `rota.py`, `RUNBOOK.md` or existing events changed.
 **Searu:** mg-20
+
+## U24 · Feature · 3 Dec 2026, 18:12
+**Asked:** Those are the right colours. Give 15 minutes either side of a shift for travel. Change the day-off colour so it doesn't clash with Family.
+**Changed:**
+- **Palette confirmed** as proposed in U23.
+- **Clash buffer:** `calendar.clash_buffer_minutes` is now 15 (was 30).
+- **Day-off events:** now Google colour 7 (Peacock, teal) instead of 2 (Sage, light green), which was too close to Family's Basil. Peacock was the only colour nobody was using. `config.json`, the `rota.py` fallback, the runbook, the README and the skill all match. This week's upcoming day-off events were recoloured; past ones were left alone.
+**Searu:** none (folded into mg-20, still a draft)

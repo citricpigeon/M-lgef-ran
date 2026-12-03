@@ -10,7 +10,7 @@ The AI only reads the photo into JSON. All the hour sums happen here, so they ar
 
 Events it makes:
   shift    purple, one per shift of Will's
-  dayoff   light green 12:00-13:00 on each day Will isn't working: DM, bar team and the rest of the building
+  dayoff   teal (Peacock) 12:00-13:00 on each day Will isn't working: DM, bar team and the rest of the building
   meeting  red, titled like "9 AM STAFF MEETING", for staff meetings on a day off or before Will's shift starts.
            A meeting that starts at or after the start of Will's shift goes into that shift's event instead.
            Meetings are paid. With no end time printed, a meeting lasts meeting_default_minutes (60).
@@ -359,7 +359,7 @@ def main(path):
     worked = {s["date"] for s in shifts}
     days_off = [d for d in week_dates(week) if d not in worked]
     recorded = {d["date"]: d for d in week.get("days_off", [])}
-    cfg = {"title": "Day off – who's in", "start": "12:00", "end": "13:00", "color_id": "2", **CONFIG.get("day_off_event", {})}
+    cfg = {"title": "Day off – who's in", "start": "12:00", "end": "13:00", "color_id": "7", **CONFIG.get("day_off_event", {})}
 
     events = []
     for s in shifts:

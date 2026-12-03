@@ -17,7 +17,7 @@
     "title": "Day off – who's in",
     "start": "12:00",
     "end": "13:00",
-    "color_id": "2",
+    "color_id": "7",
     "section": "bar"
   },
   "codes": {
@@ -41,12 +41,12 @@
       "Holidays in United Kingdom",
       "Holidays in the United Kingdom"
     ],
-    "clash_buffer_minutes": 30,
+    "clash_buffer_minutes": 15,
     "default_add_minutes": 60,
     "add_tag": "Added by Mālgefēran (calendar).",
     "reserved_color_ids": {
       "3": "shifts (Grape)",
-      "2": "day off (Sage)",
+      "7": "day off (Peacock)",
       "11": "staff meetings (Tomato)"
     },
     "categories": [
@@ -145,6 +145,6 @@
         ]
       }
     ],
-    "status": "Palette proposed 3 Dec 2026, waiting for Will to confirm"
+    "status": "Palette confirmed by Will, 3 Dec 2026"
   }
 }

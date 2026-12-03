@@ -52,7 +52,7 @@ Write `weeks/<Friday YYYY-MM-DD>.json`:
   ]
   ```
 
-  `rota.py` turns each one into a light green (Sage) **"Day off – who's in"** event, 12:00–13:00, shown as busy and not counted in Will's hours.
+  `rota.py` turns each one into a teal (Peacock) **"Day off – who's in"** event, 12:00–13:00, shown as busy and not counted in Will's hours.
 - **"+" after a time** means the person carries on in another area afterwards (for example 10:30–18:00+ on Bar, then 18:00–23:00 on Box or Usher). Find that person's other shift on the same day:
   - **For Will:** add it as its own shift in `shifts` (with its own `role`). `rota.py` links the two and shows a day total. If you can't find the second part, keep the "+" and flag it.
   - **For a team member** (on a working day or a day off): add `"then": {"section": "Box", "start": "18:00", "end": "23:00"}` to their entry, and list them in that second area too.
@@ -81,7 +81,7 @@ For each entry in `.events.json` (shifts, days off and staff meetings) **without
 
 - `summary`: copied from the entry (for example "Picture House shift – Bar", "Day off – who's in" or "Staff meeting")
 - `startTime` and `endTime`: local time, no timezone offset
-- `colorId`: copied from the entry ("3" Grape for shifts, "2" Sage for days off, "11" Tomato for meetings)
+- `colorId`: copied from the entry ("3" Grape for shifts, "7" Peacock for days off, "11" Tomato for meetings)
 - `description`: copied exactly from `.events.json`
 - `notificationLevel`: "NONE"
 - the default reminders
