@@ -31,10 +31,12 @@ On scheduled runs nobody is there to say yes. Do the "Do it" rows and list the r
 Look for, and list:
 
 - **Duplicates:** same title and start time on the same day, on the primary calendar or across calendars. Suggest which one to remove.
-- **Doubled calendars:** two subscriptions showing the same thing (for example two UK holiday calendars, so bank holidays appear twice).
+- **Doubled calendars:** two subscriptions showing the same thing (for example two UK holiday calendars, so bank holidays appear twice). Skip any pair listed in `calendar.keep_doubled_calendars`.
 - **Stale repeating events:** a series whose description mentions an end date or a final week that's already passed or coming up, but the series repeats forever. Suggest ending it on that date.
 - **Unanswered invites:** events where Will's response is still "needs action". Ask whether to accept, decline or leave them.
 - **Events with no colour** that `calendar.categories` in `config.json` can't place. Ask which category they belong to and add the keyword to config if Will says to.
+
+**Ending a series (after a yes):** the connector can't change how an event repeats. Create a copy of the series with the same title, start, length, colour, reminders and description, and an `UNTIL` date in its RRULE. List events to check that the last date is right, then delete the original series. To skip one date only, delete that single instance.
 
 ## 2. Clash checks (on command, and after every rota run)
 

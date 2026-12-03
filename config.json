@@ -41,6 +41,7 @@
       "Holidays in United Kingdom",
       "Holidays in the United Kingdom"
     ],
+    "keep_doubled_calendars": "Will keeps both UK holiday calendars on purpose (3 Dec 2026). Don't flag the doubled holidays.",
     "clash_buffer_minutes": 15,
     "default_add_minutes": 60,
     "add_tag": "Added by Mālgefēran (calendar).",

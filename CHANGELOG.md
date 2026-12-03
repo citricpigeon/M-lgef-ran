@@ -160,3 +160,11 @@ Updates that changed how the system works get a post on Searu (code `mg`). Quest
 - **Clash buffer:** `calendar.clash_buffer_minutes` is now 15 (was 30).
 - **Day-off events:** now Google colour 7 (Peacock, teal) instead of 2 (Sage, light green), which was too close to Family's Basil. Peacock was the only colour nobody was using. `config.json`, the `rota.py` fallback, the runbook, the README and the skill all match. This week's upcoming day-off events were recoloured; past ones were left alone.
 **Searu:** none (folded into mg-20, still a draft)
+
+## U25 · Data · 3 Dec 2026, 18:17
+**Asked:** End measurement day and photo day with the cut, accept the bins invite, skip the gym on the 25th only, and keep both holiday calendars.
+**Changed:**
+- **First calendar tidy-up carried out:** measurement day now ends Sun 20 Dec and photo day ends Thu 17 Dec. Both were recreated with an end date and the open-ended originals deleted. Gym on Fri 25 Dec removed (that day only). "York - Bins" accepted.
+- **Keeping both holiday calendars:** new `calendar.keep_doubled_calendars` note in `config.json`, so tidy-ups stop flagging them.
+- **Runbook:** `CALENDAR.md` now explains how to end a series, since the connector can't edit a repeat rule.
+**Searu:** none (folded into mg-20, still a draft)
