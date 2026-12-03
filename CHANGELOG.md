@@ -131,3 +131,13 @@ Updates that changed how the system works get a post on Searu (code `mg`). Quest
 - **"&":** still unknown. `config.json` notes that Will doesn't know either.
 - This week's Mon 16 and Tue 17 day-off events were updated to match. Every shift event comes out the same as before.
 **Searu:** mg-18
+
+## U22 · Feature · 3 Dec 2026, 17:56
+**Asked:** Make staff meetings a colour that stands out from the purple, green and blue on my calendar, titled just "9 AM STAFF MEETING" in capitals. Meetings usually last an hour and are paid: on a day off that's an hour's pay, on a working day it's an extra hour if it's outside my shift, and included if it's inside one. Add this to the rota skill.
+**Changed:**
+- **Colour and title:** meeting events are now Google colour 11 (Tomato, red) instead of 9 (Blueberry), titled with the start time in capitals ("9 AM STAFF MEETING", "2:30 PM STAFF MEETING (ATTEND ONE)"). Day-off events now point to "the red event". New settings `meeting_color_name` and `meeting_default_minutes` in `config.json`.
+- **One hour by default:** a meeting with only a start printed lasts `meeting_default_minutes` (60). The report marks it "no end printed, so 1h assumed".
+- **Pay:** the counting already matched what Will described (extra on a day off or outside a shift, nothing extra inside one). Meeting events now say what they add ("Paid: adds 1h 00m to your week").
+- **Skill:** the do-my-rota skill now spells out the meeting rules.
+- Tested on `weeks/example.json` plus two made-up start-only "attend one" sessions. Shift events come out identical. The live w/c 4 Dec events were updated to match; past weeks were left alone.
+**Searu:** mg-19

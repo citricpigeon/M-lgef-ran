@@ -8,7 +8,9 @@
   "google_color_id": "3",
   "opening_start_range": ["08:00", "10:30"],
   "closing_start_from": "14:00",
-  "meeting_color_id": "9",
+  "meeting_color_id": "11",
+  "meeting_color_name": "red",
+  "meeting_default_minutes": 60,
   "count_meetings_in_hours": true,
   "ignore_areas": ["Base"],
   "day_off_event": {

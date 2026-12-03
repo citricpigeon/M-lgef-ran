@@ -91,7 +91,7 @@ Found by testing on 18 real rotas:
   | ST | **Not known yet.** Neither of us knows; I'm finding out. Shown as "meaning not known yet". |
   | `&` | Not confirmed yet |
 
-- **Staff meetings** count towards my hours. On a day off, or before my shift starts, they're their own **blue** event (Google's Blueberry). If I'm already in when one starts, it's written into that shift's event instead. If the rota says "attend one", each session is marked "(attend one)" and only one counts.
+- **Staff meetings** are paid and count towards my hours: a full extra hour on a day off or outside my shift, nothing extra for any part inside a shift. If only a start time is printed, they last 1 hour. On a day off, or before my shift starts, they're their own **red** event (Google's Tomato) titled like "9 AM STAFF MEETING". If I'm already in when one starts, it's written into that shift's event instead. If the rota says "attend one", each session is marked "(attend one)" and only one counts.
 - **Missing information is never made up.** If someone's area after a "+" isn't on the sheet, that day waits until I answer.
 - **Camera RAW (DNG) files** can be read through their built-in preview, but JPG or HEIC is better.
 
@@ -105,7 +105,7 @@ Found by testing on 18 real rotas:
 | Closers | Start 14:00 or later |
 | Hours | Clock-on to clock-off (breaks don't matter) |
 | Codes | SR, DC, BL and + written out in full; ST and & not known yet |
-| Staff meetings | Google colour 9 (Blueberry, blue), counted in hours |
+| Staff meetings | Google colour 11 (Tomato, red), titled like "9 AM STAFF MEETING", 1 hour if no end printed, paid and counted in hours |
 | Days off | "Day off – who's in", 12:00–13:00, Google colour 2 (Sage, light green), busy, not counted |
 
 ## Status

@@ -11,8 +11,9 @@ The AI only reads the photo into JSON. All the hour sums happen here, so they ar
 Events it makes:
   shift    purple, one per shift of Will's
   dayoff   light green 12:00-13:00 on each day Will isn't working: DM, bar team and the rest of the building
-  meeting  blue, for staff meetings on a day off or before Will's shift starts.
+  meeting  red, titled like "9 AM STAFF MEETING", for staff meetings on a day off or before Will's shift starts.
            A meeting that starts at or after the start of Will's shift goes into that shift's event instead.
+           Meetings are paid. With no end time printed, a meeting lasts meeting_default_minutes (60).
 
 An event marked "hold" is missing something (for example where someone goes after a '+').
 It is never made up: the run asks Will, or a scheduled run leaves that day out until he answers.
@@ -26,6 +27,13 @@ ROOT = Path(__file__).resolve().parent
 CONFIG = json.loads((ROOT / "config.json").read_text())
 IGNORED_AREAS = set(CONFIG.get("ignore_areas", []))  # sections left off events until Will knows what they are
 FOOTER = "Added by rota-calendar."
+MEETING_COLOUR = CONFIG.get("meeting_color_name", "red")
+
+
+def clock(dt):
+    """9:00 -> '9 AM', 14:30 -> '2:30 PM'."""
+    h = dt.hour % 12 or 12
+    return f"{h}{dt.strftime(':%M') if dt.minute else ''} {'AM' if dt.hour < 12 else 'PM'}"
 
 
 def parse_times(date, start, end):
@@ -149,13 +157,18 @@ def uncovered_hours(start, end, shifts):
 def plan_meetings(week, shifts):
     """Decide where each staff meeting goes and how many hours it adds.
 
-    - Day off: its own blue event, with just the meeting on it.
-    - Working day, meeting starts before Will's first shift: its own blue event with the meeting's times.
+    - Day off: its own red event, with just the meeting on it.
+    - Working day, meeting starts before Will's first shift: its own red event with the meeting's times.
+    Meetings are paid: a whole hour on a day off or outside a shift, nothing extra for any part inside a shift.
+    With no end printed, a meeting lasts meeting_default_minutes (60).
     - Working day, Will is already in when it starts (or it's later in the day): written into that shift's event.
     Meeting time counts towards the week, minus any part already inside a shift.
     "Attend one" sessions count once, using the session that adds the least time."""
     planned = []
     for m in week.get("meetings", []):
+        if not m.get("end"):
+            s = datetime.strptime(f"{m['date']} {m['start']}", "%Y-%m-%d %H:%M")
+            m = {**m, "end": f"{s + timedelta(minutes=CONFIG.get('meeting_default_minutes', 60)):%H:%M}", "end_assumed": True}
         start, end = parse_times(m["date"], m["start"], m["end"])
         today = [s for s in shifts if s["date"] == m["date"]]
         extra = uncovered_hours(start, end, today) if CONFIG.get("count_meetings_in_hours", True) else 0
@@ -234,7 +247,7 @@ def dayoff_description(day, meetings):
     out = ["Day off. This isn't a shift and isn't counted in your hours."]
     for m in meetings:
         if m["date"] == day["date"]:
-            out.append(f"{meeting_label(m)}: {m['start']}–{m['end']} (see the blue event)")
+            out.append(f"{meeting_label(m)}: {m['start']}–{m['end']} (see the {MEETING_COLOUR} event)")
     out += dm_lines(day.get("dm"))
     out += team_lines(day.get("team"), CONFIG.get("day_off_event", {}).get("section", "bar"))
     areas = {k: v for k, v in (day.get("areas") or {}).items() if v and k not in IGNORED_AREAS}
@@ -282,7 +295,7 @@ def table(week, shifts, meetings, week_total, days_off, holds):
     if meetings:
         rows += ["", "### Staff meetings", ""]
         for m in meetings:
-            where = {"day off": "own blue event (day off)", "before shift": "own blue event (before your shift)",
+            where = {"day off": f"own {MEETING_COLOUR} event (day off)", "before shift": f"own {MEETING_COLOUR} event (before your shift)",
                      "in shift": "in your shift's event"}[m["where"]]
             if not m["counted"]:
                 count = "not counted (another session is)"
@@ -290,7 +303,8 @@ def table(week, shifts, meetings, week_total, days_off, holds):
                 count = f"adds {hm(m['extra'])}"
             else:
                 count = "inside your shift, no extra hours"
-            rows.append(f"- {m['start_dt']:%a %d %b} {m['start']}–{m['end']}: {meeting_label(m)} · {where} · {count}")
+            assumed = " (no end printed, so 1h assumed)" if m.get("end_assumed") else ""
+            rows.append(f"- {m['start_dt']:%a %d %b} {m['start']}–{m['end']}{assumed}: {meeting_label(m)} · {where} · {count}")
     if days_off:
         rows += ["", "### Days off", ""]
         rows += [f"- {datetime.strptime(d, '%Y-%m-%d'):%a %d %b}" for d in days_off]
@@ -370,13 +384,18 @@ def main(path):
         if m["where"] == "in shift":
             continue
         desc = [] if m["where"] == "day off" else [f"{m['start']}–{m['end']}, before your shift."]
+        if m.get("choose_one") and m["extra"]:
+            desc.append(f"Paid: adds {hm(m['extra'])} to your week if you go to this one.")
+        elif m["counted"] and m["extra"]:
+            desc.append(f"Paid: adds {hm(m['extra'])} to your week.")
         if m.get("choose_one"):
             desc.append("The rota lists more than one session. You only need to attend one.")
         if m.get("note"):
             desc.append(m["note"])
         desc += ([""] if desc else []) + [FOOTER]
-        events.append({"kind": "meeting", "summary": meeting_label(m), "start_dt": m["start_dt"], "end_dt": m["end_dt"],
-                       "colorId": CONFIG.get("meeting_color_id", "9"), "description": "\n".join(desc)})
+        title = f"{clock(m['start_dt'])} {m.get('title', 'Staff meeting')}" + (" (attend one)" if m.get("choose_one") else "")
+        events.append({"kind": "meeting", "summary": title.upper(), "start_dt": m["start_dt"], "end_dt": m["end_dt"],
+                       "colorId": CONFIG.get("meeting_color_id", "11"), "description": "\n".join(desc)})
 
     for e in events:
         held = holds.get(f"{e['start_dt']:%Y-%m-%d}") if e["kind"] != "meeting" else None

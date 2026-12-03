@@ -12,8 +12,8 @@
 
 ### Staff meetings
 
-- Sat 14 Nov 09:00–10:00: Staff meeting · own blue event (day off) · adds 1h 00m
-- Sun 15 Nov 09:00–10:00: Staff meeting · own blue event (before your shift) · adds 1h 00m
+- Sat 14 Nov 09:00–10:00: Staff meeting · own red event (day off) · adds 1h 00m
+- Sun 15 Nov 09:00–10:00: Staff meeting · own red event (before your shift) · adds 1h 00m
 - Mon 16 Nov 09:00–10:00: Staff meeting · in your shift's event · inside your shift, no extra hours
 - Tue 17 Nov 18:00–19:00: Staff meeting · in your shift's event · adds 1h 00m
 
