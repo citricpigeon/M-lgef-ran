@@ -58,6 +58,19 @@ On a **day off** with a staff meeting (a red "STAFF MEETING" rota event), that d
 - If the meeting is cancelled or moved, put the gym back to its usual 06:30–08:00, or re-time it from the new meeting.
 - Working days with a meeting are unchanged.
 
+### Religious observances (Hanukkah and similar)
+
+Will's rules for nightly observances such as Hanukkah candle lighting:
+
+- **Day off:** schedule it **at sundown** in York, for 30 minutes.
+- **Work day:** schedule a 15-minute reminder in a free slot **before the shift** (for example 11:00 before a 12:00 start). The description gives that day's sundown time, the shift times, and: "Book your break to cover sundown, or take a 5–10 minute religious break so it's covered."
+- **Friday:** light before sundown, ahead of the Shabbat candles. Say so in the description.
+- **Saturday:** light at nightfall, after Shabbat ends (sun 8.5° below the horizon). Give the nightfall time.
+- **No rota yet for that day:** put it at sundown as **provisional** and say so in the description.
+- **After every rota run:** re-time every provisional observance event in that week by these rules, update its description, and drop the "Provisional" line. This counts as pre-approved, like the gym-after-meeting rule.
+- Work sundown and nightfall out in code for York (53.96, -1.087), for example with `astral`. Never guess them.
+- Colour: Family & home (10 Basil).
+
 ## 3. Colouring (on command, and after every rota run)
 
 Match each upcoming event without a rota tag to a category in `calendar.categories` (title, then location, then description; first match wins), and set its `colorId`. Recurring events: colour the whole series, not single instances. This also recolours the series' past instances, which is fine: colour is the one change allowed to reach back. If an event already has a colour Will set by hand that doesn't match its category, ask before changing it.

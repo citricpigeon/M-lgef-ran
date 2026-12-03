@@ -177,3 +177,11 @@ Updates that changed how the system works get a post on Searu (code `mg`). Quest
 - **Applied:** after Will said yes, Tue 8 Dec (9 AM meeting) gym moved from 06:30–08:00 to 10:30–12:00.
 - **Skill:** the calendar section of do-my-rota now includes the rule.
 **Searu:** mg-21
+
+## U27 · Feature · 3 Dec 2026, 19:02
+**Asked:** Add the 8 nights of Hanukkah. On work days, put it before work with a note of when sundown is, and that I'll book my break or take a 5–10 minute religious break to cover it. On days off, put it at sundown. Where there's no rota yet, put it at sundown and re-time it by these rules once the rota is in. Colour it with family.
+**Changed:**
+- **New rule** in `CALENDAR.md` for religious observances: sundown on days off, a reminder before the shift on work days, Friday before sundown, Saturday at nightfall, and provisional at sundown when there's no rota. Provisional events are re-timed after every rota run without needing a yes.
+- **Applied:** Hanukkah, 4–11 Dec 2026. Nights 1, 2, 6 and 7 are before shifts, nights 3–5 are at sundown, and night 8 (Fri 11) is provisional at sundown. All are Basil. Sundown and nightfall were calculated for York.
+- **Settings:** "hanukkah", "shabbat" and "religious" added to the Family & home category.
+**Searu:** mg-22
