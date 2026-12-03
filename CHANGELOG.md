@@ -141,3 +141,14 @@ Updates that changed how the system works get a post on Searu (code `mg`). Quest
 - **Skill:** the do-my-rota skill now spells out the meeting rules.
 - Tested on `weeks/example.json` plus two made-up start-only "attend one" sessions. Shift events come out identical. The live w/c 4 Dec events were updated to match; past weeks were left alone.
 **Searu:** mg-19
+
+## U23 · Design · 3 Dec 2026, 18:10
+**Asked:** Expand the project and skill so that, as well as doing my weekly rota, it organises and maintains my whole calendar. Don't edit or remove anything built so far.
+**Changed:**
+- **New second job:** `CALENDAR.md` covers four things, all chosen by Will: tidy-ups (duplicates, doubled calendars, repeating events that should end, unanswered invites), clash checks against shifts and staff meetings, colouring every event by category, and plain-words adds.
+- **When:** on command ("sort my calendar"), plus a clash check and colouring for the week after every rota run.
+- **Freedom:** it can recolour any upcoming event without asking. Moving, editing, deleting, ending a series, answering invites and writing to the Family calendar all wait for a yes. Rota events are off-limits to the calendar side.
+- **Settings:** new `calendar` block in `config.json`: a 4-week window, a 30-minute clash buffer, and a proposed palette of seven categories. Grape, Sage and Tomato stay reserved for the rota. Staff meetings stay red (Will confirmed).
+- **Skill:** do-my-rota now also triggers for calendar requests and points to `CALENDAR.md`.
+- Nothing in `rota.py`, `RUNBOOK.md` or existing events changed.
+**Searu:** mg-20

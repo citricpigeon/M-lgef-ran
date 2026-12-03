@@ -1,12 +1,13 @@
 # Mālgefēran
 
-Turns photos of the Picture House paper rota into Will's shifts, hours and purple Google Calendar events. See `README.md` for what it is and `RUNBOOK.md` for the steps of every run.
+Turns photos of the Picture House paper rota into Will's shifts, hours and purple Google Calendar events. It also looks after the rest of Will's calendar: tidy-ups, clash checks, colours and plain-words adds. See `README.md` for what it is, `RUNBOOK.md` for the steps of every rota run, and `CALENDAR.md` for the calendar side.
 
 ## Rules
 
 - The AI reads the photo. `rota.py` does every sum. Never work out hours by hand.
 - Read the whole sheet, then find Will in code (his name on the rota is "William").
 - Never write to Google Calendar without checking for existing "Added by rota-calendar" events first.
+- On the calendar side, colours can change without asking. Anything else on an event Mālgefēran didn't create waits for Will's yes.
 - The repo is private. Rota data (colleagues' names and times) stays in this repo and nowhere public.
 
 ## Every change gets logged

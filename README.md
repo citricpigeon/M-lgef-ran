@@ -129,6 +129,17 @@ Put together, it means roughly **"reaching the appointed times"**, which is what
 
 A related noun, *ġefēra*, means "companion" or "comrade", so the name also carries a faint sense of the people you work alongside. That's the bar team on every event.
 
+## Looking after the rest of the calendar
+
+Since 3 Dec 2026, Mālgefēran does a second job. The rota side is unchanged; this sits on top of it. Steps are in `CALENDAR.md`, settings under `calendar` in `config.json`.
+
+- **Tidy-ups:** finds duplicates, doubled calendars, repeating events that should have ended, and invites I haven't answered.
+- **Clash checks:** flags anything that overlaps a shift or a staff meeting, or leaves under 30 minutes either side of one. It runs after every rota run too.
+- **Colour everything:** every event gets a colour by category (gym, appointments, family, social…). Purple, light green and red stay reserved for the rota.
+- **Plain-words adds:** "dentist Tues 3pm" becomes an event in the right colour, checked for clashes first.
+
+It can recolour anything on its own. Moving, editing, deleting or answering invites waits for my yes.
+
 ## Searu
 
 This project is published on [Searu](https://searu.vercel.app). Every change to how it works gets its own post.
