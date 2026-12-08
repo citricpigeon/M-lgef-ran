@@ -193,3 +193,12 @@ Updates that changed how the system works get a post on Searu (code `mg`). Quest
 - **Runbook:** a printed "stock count" (as on Tue 15 Dec) is recorded as ST.
 - **README:** the codes table and open questions match. Only "&" is still unknown.
 **Searu:** mg-22
+
+## U29 · Data · 8 Dec 2026, 20:18
+**Asked:** (about Mon 21 Dec) Kieran is doing everything everywhere for most of his shift, then he's responsible for the close on bar. Anna's name is pink because she's new, so they're showing which shift she's on.
+**Changed:**
+- **Codes:** "&" moved from `unknown_codes` to `codes`. It marks someone carrying on from a "+" shift elsewhere (for example, EEAAO then closing bar). No codes are unknown now.
+- **Sections:** new `sections` note in `config.json`: EEAAO is "Everything Everywhere All At Once", a floating role.
+- **Rota notes:** a pink-highlighted name is a new starter, so the highlight is ignored.
+- **README and runbook:** both match.
+**Searu:** none (folded into mg-22, still a draft)

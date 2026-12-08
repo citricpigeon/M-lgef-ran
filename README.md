@@ -89,8 +89,10 @@ Found by testing on 18 real rotas:
   | BL | Beer lines (cleaning them) |
   | `+` | Carries on in another area afterwards, for example Bar 10:30–18:00+ then Box 18:00–23:00. If it's my shift, the second part becomes its own event and I get a day total. |
   | ST | Stock take: counting all the stock in the building. It's a set job one person (or a pair) is given. |
-  | `&` | Not confirmed yet |
+  | `&` | Carries on here from a `+` shift elsewhere. For example, EEAAO 12:00–19:00+ then "& Kieran" on Bar 19:00–22:00, where he's responsible for closing bar. |
 
+- **EEAAO** (Everything Everywhere All At Once) is a floating role: that person covers wherever is needed.
+- **A name highlighted pink** is a new starter. The highlight only shows which shift they're on, so it's ignored.
 - **Staff meetings** are paid and count towards my hours: a full extra hour on a day off or outside my shift, nothing extra for any part inside a shift. If only a start time is printed, they last 1 hour. On a day off, or before my shift starts, they're their own **red** event (Google's Tomato) titled like "9 AM STAFF MEETING". If I'm already in when one starts, it's written into that shift's event instead. If the rota says "attend one", each session is marked "(attend one)" and only one counts.
 - **Missing information is never made up.** If someone's area after a "+" isn't on the sheet, that day waits until I answer.
 - **Camera RAW (DNG) files** can be read through their built-in preview, but JPG or HEIC is better.
@@ -104,7 +106,7 @@ Found by testing on 18 real rotas:
 | Openers | Start 08:00–10:30 |
 | Closers | Start 14:00 or later |
 | Hours | Clock-on to clock-off (breaks don't matter) |
-| Codes | SR, DC, BL, ST and + written out in full; & not known yet |
+| Codes | SR, DC, BL, ST, + and & written out in full |
 | Staff meetings | Google colour 11 (Tomato, red), titled like "9 AM STAFF MEETING", 1 hour if no end printed, paid and counted in hours |
 | Days off | "Day off – who's in", 12:00–13:00, Google colour 7 (Peacock, teal; was Sage until 3 Dec 2026), busy, not counted |
 
@@ -112,8 +114,7 @@ Found by testing on 18 real rotas:
 
 Working end to end since 1 Nov 2026. The week of 30 Oct is in my calendar.
 
-Still open:
-- What "&" means
+Still open: nothing.
 
 ## The name
 

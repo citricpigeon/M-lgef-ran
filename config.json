@@ -6,13 +6,18 @@
   "location": "",
   "unpaid_break_rules": [],
   "google_color_id": "3",
-  "opening_start_range": ["08:00", "10:30"],
+  "opening_start_range": [
+    "08:00",
+    "10:30"
+  ],
   "closing_start_from": "14:00",
   "meeting_color_id": "11",
   "meeting_color_name": "red",
   "meeting_default_minutes": 60,
   "count_meetings_in_hours": true,
-  "ignore_areas": ["Base"],
+  "ignore_areas": [
+    "Base"
+  ],
   "day_off_event": {
     "title": "Day off – who's in",
     "start": "12:00",
@@ -26,11 +31,10 @@
     "BL": "beer lines",
     "DELS": "deliveries",
     "ST": "stock take – counting all the stock in the building",
-    "+": "carries on in another area after this"
+    "+": "carries on in another area after this",
+    "&": "carries on here from a '+' shift elsewhere (for example EEAAO, then responsible for closing bar)"
   },
-  "unknown_codes": {
-    "&": "Not confirmed yet. Appears before evening Box/Usher times and before some names. Will doesn't know either (17 Nov 2026)."
-  },
+  "unknown_codes": {},
   "calendar": {
     "window_weeks": 4,
     "calendars": [
@@ -152,5 +156,11 @@
       }
     ],
     "status": "Palette confirmed by Will, 3 Dec 2026"
+  },
+  "sections": {
+    "EEAAO": "Everything Everywhere All At Once: a floating role covering wherever is needed"
+  },
+  "rota_notes": {
+    "pink_name": "A name highlighted pink is a new starter; the highlight just shows which shift they're on (Will, 8 Dec 2026)"
   }
 }

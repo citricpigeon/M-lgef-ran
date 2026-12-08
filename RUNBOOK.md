@@ -18,7 +18,7 @@ List the Drive folder **"Photos of rotas for claude"** (id `1yZulk-CSy8iuz_5lY0U
 Look at the image. If it's skewed or low-contrast, crop and zoom into sections. Transcribe **every** cell, not just Will's:
 
 - **Layout:** a Friday-to-Thursday week. Sections from top to bottom are DM, ADMIN, USH or USHER, BOX, EEAAO, BAR, BASE. Each shift's time is printed directly **above** the person's name in the same column.
-- **Keep times exactly as printed**, codes included (for example `08:30-16:00DC`, `10:30-19:30+`, `&18:00-23:00`). Treat `=` between two times as `-`.
+- **Keep times exactly as printed**, codes included (for example `08:30-16:00DC`, `10:30-19:30+`, `&18:00-23:00`). Treat `=` between two times as `-`. A name highlighted pink is a new starter; ignore the highlight.
 - **Dates:** use the printed month and year if they're there. Headers can be wrong (for example "THU 29" after "WED 4"), so count forward from the Friday. Will uploads every week in order, so if there's no month, the new week is the one that follows on from the most recent week in `weeks/` (for example "FRI 6" after the week of Fri 30 Oct is Fri 6 Nov). Take that and don't ask. Only if the printed Friday doesn't follow on (a gap, or a repeat of a week already done) **ask** (on-command) or **skip and flag it** (scheduled).
 
 ## 3. Build the week file
@@ -62,7 +62,7 @@ Write `weeks/<Friday YYYY-MM-DD>.json`:
   - **Working day, meeting starts before Will's first shift:** its own red event with the meeting's times, then the shift as normal.
   - **Working day, Will is already in when it starts (or it's later that day):** no separate event. It's written into that shift's event ("during this shift" or "after this shift").
   - **Pay:** meetings are paid. On a day off, or outside Will's shift on a working day, the hour is extra. Any part inside a shift is already paid by the shift. "Attend one" sessions count once.
-- **`note`** holds codes such as SR, DC, BL or "+". Don't change times because of a code. `rota.py` writes out known codes from `config.json` (SR = stock rotate, DC = deep clean, BL = beer lines, ST = stock take). A printed "stock count" is the same job as ST, so record it as `ST`. Unknown codes are kept as printed and flagged in the report. If Will has a code on his own shift, it shows on his event as "Your task".
+- **`note`** holds codes such as SR, DC, BL or "+". Don't change times because of a code. `rota.py` writes out known codes from `config.json` (SR = stock rotate, DC = deep clean, BL = beer lines, ST = stock take, & = carrying on from a "+" elsewhere). A printed "stock count" is the same job as ST, so record it as `ST`. Unknown codes are kept as printed and flagged in the report. If Will has a code on his own shift, it shows on his event as "Your task".
 
 Then run `python3 rota.py weeks/<file>.json`. It writes `.md` (the table), `.ics` and `.events.json`.
 
