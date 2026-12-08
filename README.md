@@ -88,7 +88,7 @@ Found by testing on 18 real rotas:
   | DC | Deep clean |
   | BL | Beer lines (cleaning them) |
   | `+` | Carries on in another area afterwards, for example Bar 10:30–18:00+ then Box 18:00–23:00. If it's my shift, the second part becomes its own event and I get a day total. |
-  | ST | **Not known yet.** Neither of us knows; I'm finding out. Shown as "meaning not known yet". |
+  | ST | Stock take: counting all the stock in the building. It's a set job one person (or a pair) is given. |
   | `&` | Not confirmed yet |
 
 - **Staff meetings** are paid and count towards my hours: a full extra hour on a day off or outside my shift, nothing extra for any part inside a shift. If only a start time is printed, they last 1 hour. On a day off, or before my shift starts, they're their own **red** event (Google's Tomato) titled like "9 AM STAFF MEETING". If I'm already in when one starts, it's written into that shift's event instead. If the rota says "attend one", each session is marked "(attend one)" and only one counts.
@@ -104,7 +104,7 @@ Found by testing on 18 real rotas:
 | Openers | Start 08:00–10:30 |
 | Closers | Start 14:00 or later |
 | Hours | Clock-on to clock-off (breaks don't matter) |
-| Codes | SR, DC, BL and + written out in full; ST and & not known yet |
+| Codes | SR, DC, BL, ST and + written out in full; & not known yet |
 | Staff meetings | Google colour 11 (Tomato, red), titled like "9 AM STAFF MEETING", 1 hour if no end printed, paid and counted in hours |
 | Days off | "Day off – who's in", 12:00–13:00, Google colour 7 (Peacock, teal; was Sage until 3 Dec 2026), busy, not counted |
 
@@ -113,7 +113,6 @@ Found by testing on 18 real rotas:
 Working end to end since 1 Nov 2026. The week of 30 Oct is in my calendar.
 
 Still open:
-- What ST means. Neither of us knows yet; I'll find out and update it.
 - What "&" means
 
 ## The name

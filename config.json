@@ -25,10 +25,10 @@
     "DC": "deep clean",
     "BL": "beer lines",
     "DELS": "deliveries",
+    "ST": "stock take – counting all the stock in the building",
     "+": "carries on in another area after this"
   },
   "unknown_codes": {
-    "ST": "Not known yet. Will is finding out (noted 1 Nov 2026).",
     "&": "Not confirmed yet. Appears before evening Box/Usher times and before some names. Will doesn't know either (17 Nov 2026)."
   },
   "calendar": {

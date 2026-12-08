@@ -185,3 +185,11 @@ Updates that changed how the system works get a post on Searu (code `mg`). Quest
 - **Applied:** Hanukkah, 4–11 Dec 2026. Nights 1, 2, 6 and 7 are before shifts, nights 3–5 are at sundown, and night 8 (Fri 11) is provisional at sundown. All are Basil. Sundown and nightfall were calculated for York.
 - **Settings:** "hanukkah", "shabbat" and "religious" added to the Family & home category.
 **Searu:** none. Will chose not to post it (personal).
+
+## U28 · Data · 8 Dec 2026, 20:10
+**Asked:** ST means stock take: counting all the stock in the building. It's a set job someone is given.
+**Changed:**
+- **Codes:** ST moved from `unknown_codes` to `codes` in `config.json`, so events now read "ST – stock take – counting all the stock in the building" instead of "meaning not known yet".
+- **Runbook:** a printed "stock count" (as on Tue 15 Dec) is recorded as ST.
+- **README:** the codes table and open questions match. Only "&" is still unknown.
+**Searu:** mg-22
