@@ -32,7 +32,7 @@
     "DELS": "deliveries",
     "ST": "stock take – counting all the stock in the building",
     "+": "carries on in another area after this",
-    "&": "carries on here from a '+' shift elsewhere (for example EEAAO, then responsible for closing bar)"
+    "&": "carrying on here from a '+' shift elsewhere"
   },
   "unknown_codes": {},
   "calendar": {
