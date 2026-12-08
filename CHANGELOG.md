@@ -208,3 +208,10 @@ Updates that changed how the system works get a post on Searu (code `mg`). Quest
 **Changed:**
 - **Openers:** `opening_start_range` is now 07:00–10:30 (was 08:00–10:30), so early openers like Ben 07:45 on Wed 16 Dec are listed under OPENING instead of MID. The `rota.py` fallback and the README match.
 **Searu:** none (folded into mg-22, still a draft)
+
+## U31 · Build · 8 Dec 2026, 20:18
+**Asked:** (Tue 15 Dec) Yes, Lottie's "+" goes to the stock count, which is printed with no times.
+**Changed:**
+- **`rota.py`:** a `then` can now have just a section and no times. It shows as "then Stock take (no time printed)" instead of holding the day.
+- **Runbook:** says when to use it (only when the second area is on the sheet and the link is clear or confirmed).
+**Searu:** none (folded into mg-22, still a draft)

@@ -95,7 +95,9 @@ def then_text(p):
     """For a '+' shift: where the person goes next, if the rota shows it."""
     t = p.get("then")
     if t:
-        return f"then {t['section']} {t['start']}–{t['end']}"
+        if t.get("start") and t.get("end"):
+            return f"then {t['section']} {t['start']}–{t['end']}"
+        return f"then {t['section']} (no time printed)"
     if has_plus(p):
         return "then another area, not on the rota yet"
     return ""
