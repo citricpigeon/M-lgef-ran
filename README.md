@@ -29,7 +29,7 @@ You: 12:00–20:30 (8h 30m) · week total 44h 30m
 
 DM: Jack 08:30–16:30 → George 16:00–22:30
 
-OPENING bar (start 08:00–10:30)
+OPENING bar (start 07:00–10:30)
 • Richard 08:30–16:30 (DC)
 • Giovine 10:30–15:00
 • Louis 10:30–18:15
@@ -103,7 +103,7 @@ Found by testing on 18 real rotas:
 |---|---|
 | Name on rota | William |
 | Event colour | Google colour 3 (Grape) |
-| Openers | Start 08:00–10:30 |
+| Openers | Start 07:00–10:30 (usually 08:30; earlier when the header says the building opens early, e.g. "open at 8.45") |
 | Closers | Start 14:00 or later |
 | Hours | Clock-on to clock-off (breaks don't matter) |
 | Codes | SR, DC, BL, ST, + and & written out in full |

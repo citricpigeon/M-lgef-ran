@@ -202,3 +202,9 @@ Updates that changed how the system works get a post on Searu (code `mg`). Quest
 - **Rota notes:** a pink-highlighted name is a new starter, so the highlight is ignored.
 - **README and runbook:** both match.
 **Searu:** none (folded into mg-22, still a draft)
+
+## U30 · Feature · 8 Dec 2026, 20:18
+**Asked:** Shifts usually start at 08:30, but when the header says the building opens earlier than the usual 10:30 (for example "open at 8.45"), someone like Ben comes in at 07:45 to open it.
+**Changed:**
+- **Openers:** `opening_start_range` is now 07:00–10:30 (was 08:00–10:30), so early openers like Ben 07:45 on Wed 16 Dec are listed under OPENING instead of MID. The `rota.py` fallback and the README match.
+**Searu:** none (folded into mg-22, still a draft)

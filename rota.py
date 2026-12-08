@@ -121,7 +121,7 @@ def dm_lines(dm):
 
 def team_lines(team, section):
     """Bar team (or whichever section) split into openers, mids and closers."""
-    rng = CONFIG.get("opening_start_range", ["08:00", "10:30"])
+    rng = CONFIG.get("opening_start_range", ["07:00", "10:30"])
     open_from, open_to = (to_min(t) for t in rng)
     close_at = CONFIG.get("closing_start_from", "14:00")
     openers, closers, mids = [], [], []
