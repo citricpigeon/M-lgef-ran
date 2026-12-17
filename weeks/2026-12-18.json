@@ -1,50 +1,52 @@
 {
  "week_commencing": "2026-12-18",
- "source": "Drive 83534ecf-5ca3-4cc8-88e1-9d91a2d5400c.jpg (header prints OCT 2026 and FRI 18 - THU 24; follows on from w/c 11 Dec, so 18-24 Dec. Name printed 'William'. '=' read as '-' (Bar Fri Anna, Sat Giovine, Sun Giovine, Mon Jess, Tue Anna, Wed Kieran; Box Tue Jake; EEAAO Sun Beth; Usher Thu Ant). Anna's name highlighted pink on Fri/Mon/Tue/Wed bar. 'Kieran Kids' Club Pyjama Party' printed across the Fri/Sat admin rows; Will says it's Saturday (a working day, so not on any event). Mon EEAAO Kieran 12:00-19:00+ continues as '& Kieran' on Bar 19:00-22:00. Mon Usher 'Mylesinc&Box' kept as printed. 'Lousie' Wed Box read as Louise. Fri EEAAO cell partly covered by a decoration, read as empty. Base ignored (Fri Ben 18:00-23:30, Sat Ben 18:00-23:00). No staff meetings printed)",
+ "source": "Drive 83534ecf-5ca3-4cc8-88e1-9d91a2d5400c.jpg (header prints OCT 2026 and FRI 18 - THU 24; follows on from w/c 11 Dec, so 18-24 Dec. Name printed 'William'. '=' read as '-' (Bar Fri Anna, Sat Giovine, Sun Giovine, Mon Jess, Tue Anna, Wed Kieran; Box Tue Jake; EEAAO Sun Beth; Usher Thu Ant). Anna's name highlighted pink on Fri/Mon/Tue/Wed bar. 'Kieran Kids' Club Pyjama Party' printed across the Fri/Sat admin rows; Will says it's Saturday (a working day, so not on any event). Mon EEAAO Kieran 12:00-19:00+ continues as '& Kieran' on Bar 19:00-22:00. Mon Usher 'Mylesinc&Box' kept as printed. 'Lousie' Wed Box read as Louise. Fri EEAAO cell partly covered by a decoration, read as empty. Base ignored (Fri Ben 18:00-23:30, Sat Ben 18:00-23:00). No staff meetings printed). SWAP (Will, 17 Dec 2026): Will and Anna swapped Sat 19 and Mon 21. Printed sheet has William Sat 12:00-21:00 and Anna Mon 10:30-19:30; this file has Anna on Sat and Will on Mon",
  "shifts": [
   {
-   "date": "2026-12-19",
-   "start": "12:00",
-   "end": "21:00",
+   "date": "2026-12-21",
+   "start": "10:30",
+   "end": "19:30",
    "role": "Bar",
    "note": "",
    "dm": [
     {
      "name": "Richard",
-     "start": "08:15",
-     "end": "16:15"
+     "start": "08:30",
+     "end": "16:30"
     },
     {
-     "name": "Danny",
-     "start": "15:00",
-     "end": "23:00"
+     "name": "Jack",
+     "start": "14:30",
+     "end": "22:30"
     }
    ],
    "team": [
     {
      "name": "Beth",
-     "start": "08:15",
-     "end": "16:00"
+     "start": "08:30",
+     "end": "16:00",
+     "note": "DC"
+    },
+    {
+     "name": "Lottie",
+     "start": "10:30",
+     "end": "19:00"
     },
     {
      "name": "Jake",
-     "start": "09:15",
-     "end": "16:00"
+     "start": "12:00",
+     "end": "21:00"
     },
     {
-     "name": "Gracie",
-     "start": "10:30",
-     "end": "19:30"
-    },
-    {
-     "name": "Louis",
+     "name": "Jess",
      "start": "16:00",
-     "end": "23:00"
+     "end": "22:00"
     },
     {
-     "name": "Giovine",
-     "start": "16:00",
-     "end": "23:00"
+     "name": "Kieran",
+     "start": "19:00",
+     "end": "22:00",
+     "note": "&"
     }
    ]
   },
@@ -266,6 +268,95 @@
    }
   },
   {
+   "date": "2026-12-19",
+   "dm": [
+    {
+     "name": "Richard",
+     "start": "08:15",
+     "end": "16:15"
+    },
+    {
+     "name": "Danny",
+     "start": "15:00",
+     "end": "23:00"
+    }
+   ],
+   "team": [
+    {
+     "name": "Beth",
+     "start": "08:15",
+     "end": "16:00"
+    },
+    {
+     "name": "Jake",
+     "start": "09:15",
+     "end": "16:00"
+    },
+    {
+     "name": "Gracie",
+     "start": "10:30",
+     "end": "19:30"
+    },
+    {
+     "name": "Louis",
+     "start": "16:00",
+     "end": "23:00"
+    },
+    {
+     "name": "Giovine",
+     "start": "16:00",
+     "end": "23:00"
+    },
+    {
+     "name": "Anna",
+     "start": "12:00",
+     "end": "21:00"
+    }
+   ],
+   "areas": {
+    "Admin": [
+     {
+      "name": "Cath"
+     },
+     {
+      "name": "Kieran – Kids' Club Pyjama Party"
+     }
+    ],
+    "Usher": [
+     {
+      "name": "Ant",
+      "start": "09:45",
+      "end": "20:00"
+     },
+     {
+      "name": "Grace",
+      "start": "15:00",
+      "end": "23:00"
+     }
+    ],
+    "Box": [
+     {
+      "name": "Nigel",
+      "start": "09:45",
+      "end": "20:00"
+     },
+     {
+      "name": "Myles",
+      "start": "13:15",
+      "end": "20:45"
+     }
+    ],
+    "EEAAO": [
+     {
+      "name": "Olivia",
+      "start": "11:00",
+      "end": "20:00"
+     }
+    ],
+    "Base": []
+   }
+  },
+  {
    "date": "2026-12-20",
    "dm": [
     {
@@ -339,96 +430,6 @@
       "name": "Beth",
       "start": "11:00",
       "end": "20:00"
-     }
-    ],
-    "Base": []
-   }
-  },
-  {
-   "date": "2026-12-21",
-   "dm": [
-    {
-     "name": "Richard",
-     "start": "08:30",
-     "end": "16:30"
-    },
-    {
-     "name": "Jack",
-     "start": "14:30",
-     "end": "22:30"
-    }
-   ],
-   "team": [
-    {
-     "name": "Beth",
-     "start": "08:30",
-     "end": "16:00",
-     "note": "DC"
-    },
-    {
-     "name": "Lottie",
-     "start": "10:30",
-     "end": "19:00"
-    },
-    {
-     "name": "Anna",
-     "start": "10:30",
-     "end": "19:30"
-    },
-    {
-     "name": "Jake",
-     "start": "12:00",
-     "end": "21:00"
-    },
-    {
-     "name": "Jess",
-     "start": "16:00",
-     "end": "22:00"
-    },
-    {
-     "name": "Kieran",
-     "start": "19:00",
-     "end": "22:00",
-     "note": "&"
-    }
-   ],
-   "areas": {
-    "Admin": [
-     {
-      "name": "Cath"
-     }
-    ],
-    "Usher": [
-     {
-      "name": "Grace",
-      "start": "10:00",
-      "end": "19:30"
-     },
-     {
-      "name": "Myles",
-      "start": "15:15",
-      "end": "22:30",
-      "note": "inc&Box"
-     }
-    ],
-    "Box": [
-     {
-      "name": "Louise",
-      "start": "10:00",
-      "end": "20:00"
-     }
-    ],
-    "EEAAO": [
-     {
-      "name": "Kieran",
-      "start": "12:00",
-      "end": "19:00",
-      "note": "+",
-      "then": {
-       "section": "Bar",
-       "start": "19:00",
-       "end": "22:00"
-      }
      }
     ],
     "Base": []
