@@ -162,5 +162,10 @@
   },
   "rota_notes": {
     "pink_name": "A name highlighted pink is a new starter; the highlight just shows which shift they're on (Will, 8 Dec 2026)"
+  },
+  "widget": {
+    "status_file": "Mālgefēran widget status",
+    "status_file_id": "1fIxNbI4rbC33lNvNEcOdnT4f-ad4MJ6g",
+    "seen": "2026-12-08T20:08:26.323Z"
   }
 }

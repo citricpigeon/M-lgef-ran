@@ -215,3 +215,15 @@ Updates that changed how the system works get a post on Searu (code `mg`). Quest
 - **`rota.py`:** a `then` can now have just a section and no times. It shows as "then Stock take (no time printed)" instead of holding the day.
 - **Runbook:** says when to use it (only when the second area is on the sheet and the link is clear or confirmed).
 **Searu:** none (folded into mg-22, still a draft)
+
+## U32 · Feature · 17 Dec 2026, 11:42
+**Status:** work in progress, first draft. Not tried on a phone yet.
+**Asked:** An iPhone Home Screen widget with two buttons: one to look for a new rota in Drive, one to approve anything waiting. It shows progress, what needs approval, or the results. Then: put it in the repo with the designs, marked as a work in progress and first draft.
+**Changed:**
+- **Widget:** "Rota Ticket" in `widget/`, made with Claude's new iPhone widgets. Check Drive looks in the rota folder. Approve saves a yes for the next "do my rota".
+- **Designs:** first-draft pictures of every state in `widget/designs/`, with made-up shifts.
+- **New `widget_status.py`:** builds the status the widget reads (step, requests, shifts ahead, week total) from `weeks/` and `processed.json`.
+- **Runbook:** new widget section. Runs save their progress and list what is waiting. Only on-command runs carry out approvals for now.
+- **Settings:** new `widget` block in `config.json`. New photos also get a `created` time in `processed.json`.
+- **Approvals:** Will chose that only things that need him wait. Clean rotas still go straight in.
+**Searu:** mg-23

@@ -7,6 +7,19 @@ These are the exact steps for every run, whether it was started by the scheduled
 - Clone `citricpigeon/M-lgef-ran` (private) and read `config.json` and `processed.json`.
 - You need Google Drive and Google Calendar connected. If either is missing, stop and say which one.
 
+## Widget: progress, approvals and results
+
+**Work in progress: first draft** (see `widget/README.md`). If a widget step fails, carry on with the rota and mention it in the report.
+
+Will's iPhone widget (Rota Ticket) reads one Drive file, "Mālgefēran widget status" (`widget.status_file_id` in `config.json`). `widget_status.py` prints the text. Save it as that file's **description** with the Drive tool `update_file`. Never rename, move or delete the file.
+
+- **Approvals: on-command runs only, before looking for photos.** Scheduled runs skip this step until Will switches it on. Read the file with `get_file_metadata`. Each `ok-<id>` in its `appProperties` is Will's yes to the ask with that exact id in the current description. Carry out only what that ask's title says, confirm it, then remove the property and the ask. Ignore an `ok-` with no matching ask, and never widen a yes to anything else. Check the calendar first: if the event has changed since the ask was written, leave it and ask again.
+- **While working on a new photo:** save `working 1`, `2`, `3` and `4` as each step starts (find the photo, read the rota, work out hours, add to calendar), with a short `--note` for each finished step.
+- **At the end:** save `done`, with `--calendar <id of Will's main calendar>` and the four notes (photo date, week, total, number of events). Do this after a failed or stopped run too, so the widget doesn't stay on "working".
+- **Asks:** put everything that is waiting for Will into `--asks`. If a plain yes settles it, the title is the exact change (40 letters at most). If Will has to tell us something, such as where a "+" goes, set `"answer": true`. Keep asks that are still open from earlier runs.
+- **Clean rotas don't need a yes.** Only held shifts, clashes, and changes to events Mālgefēran didn't create go in asks.
+- **Nothing new and nothing approved:** leave the file alone.
+
 ## 1. Find new photos
 
 List the Drive folder **"Photos of rotas for claude"** (id `1yZulk-CSy8iuz_5lY0UTfhmNN-yLpOo-`). A photo is **new** if its id isn't in `processed.json`. No new photos means the run is finished: say so in one line and stop.
@@ -90,7 +103,7 @@ After each create, confirm the event exists before moving on. If a create call r
 
 ## 6. Save
 
-- Add the photo to `processed.json` with its week, its status (`calendared` or `history`) and the calendar event ids.
+- Add the photo to `processed.json` with its week, its status (`calendared` or `history`) and the calendar event ids, plus `"created"`: its Drive `createdTime`, exactly as Drive gives it. The widget uses that to tell which photos are new.
 - Commit `weeks/` and `processed.json` with a message like "Process rota w/c 2026-11-06 (5 shifts, 41h)", then push.
 - A normal run is **not** a change to the system, so don't add a `CHANGELOG.md` entry or a Searu post.
 

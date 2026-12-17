@@ -1,0 +1,44 @@
+{
+ "skill": "94bc71aa.114dab22",
+ "harness": "1.1",
+ "name": "Rota Ticket",
+ "prompt": "A widget for my rota project that sits on the home screen of my iPhone, with 2 buttons and displaying information, in the different sizes. 1 button is to activate you looking for the new file in the Google Drive, and the other approves anything you bring to me. The display information is either you working through your processes, or needing approval, or displaying your results. Only things that need me wait for approval. Uses Google Drive.",
+ "look": {
+  "level": 3,
+  "style": "Ticket stub",
+  "idea": "Next shift, or what the rota run needs",
+  "hero": "A cinema ticket: day on the stub, times or message on the body",
+  "archetype": "tiles",
+  "palette": "grape ground, pale lilac ticket, white ink, red only for what needs him",
+  "type": "default, hero 28, rows 15"
+ },
+ "hosts": [
+  "www.google.com"
+ ],
+ "location": false,
+ "settings": [],
+ "connector": {
+  "name": "Google Drive",
+  "tools": [
+   "get_file_metadata",
+   "search_files",
+   "update_file"
+  ],
+  "reads": [
+   "get_file_metadata",
+   "search_files"
+  ]
+ },
+ "updates": [
+  {
+   "kind": "poll",
+   "origin": "inferred",
+   "minutes": 30
+  },
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 1440
+  }
+ ]
+}

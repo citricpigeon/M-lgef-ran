@@ -65,6 +65,8 @@ The AI only reads the photo. Every sum is done in code, so the hours are always 
 - `weeks/YYYY-MM-DD.json`: one rota week, named by its Friday
 - `processed.json`: which Drive photos have been handled, so nothing is done twice
 - `history/`: my shifts from older rotas, plus one full-sheet transcription
+- `widget/`: the iPhone widget and its designs (work in progress)
+- `widget_status.py`: builds the status text the widget reads
 - `RUNBOOK.md`: the exact steps Claude follows on each run
 - `CHANGELOG.md`: every change to how the system works, one entry per request
 
@@ -114,7 +116,7 @@ Found by testing on 18 real rotas:
 
 Working end to end since 1 Nov 2026. The week of 30 Oct is in my calendar.
 
-Still open: nothing.
+Still open: the iPhone widget, which is a first draft and hasn't been tried on a phone yet.
 
 ## The name
 
@@ -139,6 +141,12 @@ Since 3 Dec 2026, Mālgefēran does a second job. The rota side is unchanged; th
 - **Plain-words adds:** "dentist Tues 3pm" becomes an event in the right colour, checked for clashes first.
 
 It can recolour anything on its own. Moving, editing, deleting or answering invites waits for my yes.
+
+## The iPhone widget (work in progress, first draft)
+
+Rota Ticket is a Home Screen widget with two buttons: **Check Drive** looks for a new rota photo, and **Approve** says yes to anything waiting for me. In between it shows my next shift, what a run is doing, or what needs my OK. See [`widget/README.md`](widget/README.md) for the designs and what's left to do.
+
+![First draft of the widget, with made-up shifts](widget/designs/1-results.webp)
 
 ## Searu
 
