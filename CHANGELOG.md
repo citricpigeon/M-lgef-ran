@@ -227,3 +227,12 @@ Updates that changed how the system works get a post on Searu (code `mg`). Quest
 - **Settings:** new `widget` block in `config.json`. New photos also get a `created` time in `processed.json`.
 - **Approvals:** Will chose that only things that need him wait. Clean rotas still go straight in.
 **Searu:** mg-23
+
+## U33 · Feature · 19 Dec 2026, 17:56
+**Asked:** (w/c 25 Dec) Christmas Day is counted as paid leave. Yes, "eeaao cls" means the EEAAO person closes Box, and yes, put the bar closing time on the shift events.
+**Changed:**
+- **Paid leave:** new `leave` list in the week file. `rota.py` makes an all-day teal "Christmas Day – paid leave" event instead of an empty "Day off – who's in", lists it under "Paid leave" in the table, and adds its hours to the week only once `hours` is set.
+- **Day notes:** new `day_notes` in the week file for things printed for the day, not a person (last food, bar close, EEAAO closes Box). They show as a "Today:" line on that day's event.
+- **Settings:** `rota_notes` in `config.json` records what "eeaao cls" means and that last-food and bar-close lines are day notes.
+- **Runbook:** says when to use both.
+**Searu:** mg-24 (draft)

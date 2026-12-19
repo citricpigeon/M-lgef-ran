@@ -14,6 +14,11 @@ Events it makes:
   meeting  red, titled like "9 AM STAFF MEETING", for staff meetings on a day off or before Will's shift starts.
            A meeting that starts at or after the start of Will's shift goes into that shift's event instead.
            Meetings are paid. With no end time printed, a meeting lasts meeting_default_minutes (60).
+  leave    all-day teal event for paid leave (for example Christmas Day, when the building is closed).
+           It replaces that day's "Day off – who's in" event. Its hours count only if "hours" is given.
+
+Notes printed for a day rather than a person (last food, bar close, who closes Box) go in
+"day_notes" as {"YYYY-MM-DD": ["Bar closes 9pm", ...]} and show near the top of that day's event.
 
 An event marked "hold" is missing something (for example where someone goes after a '+').
 It is never made up: the run asks Will, or a scheduled run leaves that day out until he answers.
@@ -215,12 +220,18 @@ def meeting_in_shift_line(m, shift):
     return f"{meeting_label(m)}: {m['start']}–{m['end']} ({when})"
 
 
-def shift_description(shift, all_shifts, week_total, meetings):
+def note_lines(notes):
+    """Day notes printed on the sheet (last food, bar close...), shown under the first line."""
+    return [f"Today: {' · '.join(notes)}"] if notes else []
+
+
+def shift_description(shift, all_shifts, week_total, meetings, notes=None):
     """Event text: Will's hours, anything else he's on that day, meetings, the DM and the bar team."""
     out = [f"You: {shift['start']}–{shift['end']} ({hm(shift['paid'])}) · week total {hm(week_total)}"]
     task = explain(shift.get("note", ""), drop_plus=True)
     if task:
         out.append(f"Your task: {task}")
+    out += note_lines(notes)
     same_day = [s for s in all_shifts if s["date"] == shift["date"] and s is not shift]
     mine = [m for m in meetings if m["host"] is shift]
     out += [meeting_in_shift_line(m, shift) for m in mine]
@@ -244,9 +255,9 @@ def shift_description(shift, all_shifts, week_total, meetings):
     return "\n".join(out)
 
 
-def dayoff_description(day, meetings):
+def dayoff_description(day, meetings, notes=None):
     """Day-off event text: who's DM, the bar team, and everyone else in the building with their times."""
-    out = ["Day off. This isn't a shift and isn't counted in your hours."]
+    out = ["Day off. This isn't a shift and isn't counted in your hours."] + note_lines(notes)
     for m in meetings:
         if m["date"] == day["date"]:
             out.append(f"{meeting_label(m)}: {m['start']}–{m['end']} (see the {MEETING_COLOUR} event)")
@@ -267,7 +278,7 @@ def week_dates(week):
     return [(first + timedelta(days=i)).strftime("%Y-%m-%d") for i in range(7)]
 
 
-def table(week, shifts, meetings, week_total, days_off, holds):
+def table(week, shifts, meetings, week_total, days_off, holds, leave=()):
     # Hours are clock-on to clock-off. Break columns only appear if break rules are switched on in config.
     breaks = bool(CONFIG.get("unpaid_break_rules"))
     head = "| Day | Date | Start | End | Role | Hours | Task |" + (" Unpaid break | Paid hours |" if breaks else "")
@@ -287,11 +298,14 @@ def table(week, shifts, meetings, week_total, days_off, holds):
             row += f" {s['unpaid_break_min']}m | {hm(s['paid'])} |"
         rows.append(row)
     meeting_hours = sum(m["extra"] for m in meetings if m["counted"])
-    total_len = sum(s["length"] for s in shifts) + meeting_hours
+    leave_hours = sum(l.get("hours") or 0 for l in leave)
+    total_len = sum(s["length"] for s in shifts) + meeting_hours + leave_hours
     total_paid = week_total
     label = f"{len(shifts)} shifts"
     if meeting_hours:
         label += f" + staff meetings ({hm(meeting_hours)})"
+    if leave_hours:
+        label += f" + paid leave ({hm(leave_hours)})"
     total = f"**{label} - {hm(total_len)}**" if not breaks else f"**{label} - {hm(total_len)} on site - {hm(total_paid)} paid**"
     rows += ["", total]
     if meetings:
@@ -307,6 +321,11 @@ def table(week, shifts, meetings, week_total, days_off, holds):
                 count = "inside your shift, no extra hours"
             assumed = " (no end printed, so 1h assumed)" if m.get("end_assumed") else ""
             rows.append(f"- {m['start_dt']:%a %d %b} {m['start']}–{m['end']}{assumed}: {meeting_label(m)} · {where} · {count}")
+    if leave:
+        rows += ["", "### Paid leave", ""]
+        for l in leave:
+            count = f"adds {hm(l['hours'])}" if l.get("hours") else "hours not set, so not in the week total"
+            rows.append(f"- {datetime.strptime(l['date'], '%Y-%m-%d'):%a %d %b}: {l.get('title', 'Paid leave')} · {count}")
     if days_off:
         rows += ["", "### Days off", ""]
         rows += [f"- {datetime.strptime(d, '%Y-%m-%d'):%a %d %b}" for d in days_off]
@@ -330,8 +349,12 @@ def ics(events):
             # Stable UID: re-importing the same shift or meeting updates it instead of duplicating it
             f"UID:{e['start_dt']:%Y%m%dT%H%M}-{e['kind']}-rota-calendar@{who}",
             f"DTSTAMP:{stamp}",
-            f"DTSTART;TZID={tz}:{e['start_dt']:%Y%m%dT%H%M%S}",
-            f"DTEND;TZID={tz}:{e['end_dt']:%Y%m%dT%H%M%S}",
+        ]
+        if e.get("all_day"):
+            lines += [f"DTSTART;VALUE=DATE:{e['start_dt']:%Y%m%d}", f"DTEND;VALUE=DATE:{e['end_dt']:%Y%m%d}"]
+        else:
+            lines += [f"DTSTART;TZID={tz}:{e['start_dt']:%Y%m%dT%H%M%S}", f"DTEND;TZID={tz}:{e['end_dt']:%Y%m%dT%H%M%S}"]
+        lines += [
             f"SUMMARY:{esc(e['summary'])}",
             f"DESCRIPTION:{esc(e['description'])}",
         ]
@@ -347,7 +370,9 @@ def main(path):
     week = json.loads(path.read_text())
     shifts = sorted((parse_shift(s) for s in week["shifts"]), key=lambda s: s["start_dt"])
     meetings, meeting_hours = plan_meetings(week, shifts)
-    week_total = sum(s["paid"] for s in shifts) + meeting_hours
+    leave = week.get("leave", [])
+    notes = week.get("day_notes", {})
+    week_total = sum(s["paid"] for s in shifts) + meeting_hours + sum(l.get("hours") or 0 for l in leave)
 
     # Anything missing is held and asked about, never guessed
     holds = {}
@@ -359,7 +384,8 @@ def main(path):
             holds.setdefault(s["date"], []).append("second area after '+' for " + ", ".join(names))
 
     worked = {s["date"] for s in shifts}
-    days_off = [d for d in week_dates(week) if d not in worked]
+    on_leave = {l["date"] for l in leave}
+    days_off = [d for d in week_dates(week) if d not in worked and d not in on_leave]
     recorded = {d["date"]: d for d in week.get("days_off", [])}
     cfg = {"title": "Day off – who's in", "start": "12:00", "end": "13:00", "color_id": "7", **CONFIG.get("day_off_event", {})}
 
@@ -370,7 +396,7 @@ def main(path):
             "summary": CONFIG.get("event_title", "Work shift") + (f" – {s['role']}" if s.get("role") else ""),
             "start_dt": s["start_dt"], "end_dt": s["end_dt"],
             "colorId": CONFIG.get("google_color_id", "3"),
-            "description": shift_description(s, shifts, week_total, meetings),
+            "description": shift_description(s, shifts, week_total, meetings, notes.get(s["date"])),
         })
     for d in days_off:
         day = recorded.get(d, {"date": d})
@@ -381,7 +407,15 @@ def main(path):
             holds.setdefault(d, []).append("second area after '+' for " + ", ".join(names))
         start, end = parse_times(d, cfg["start"], cfg["end"])
         events.append({"kind": "dayoff", "summary": cfg["title"], "start_dt": start, "end_dt": end,
-                       "colorId": cfg["color_id"], "description": dayoff_description(day, meetings)})
+                       "colorId": cfg["color_id"], "description": dayoff_description(day, meetings, notes.get(d))})
+    for l in leave:
+        start = datetime.strptime(l["date"], "%Y-%m-%d")
+        desc = ["Paid leave. " + (f"Counts as {hm(l['hours'])} in your week." if l.get("hours")
+                                  else "Hours not set yet, so it isn't in your week total.")]
+        desc += note_lines(notes.get(l["date"])) + ["", FOOTER]
+        events.append({"kind": "leave", "all_day": True, "summary": f"{l.get('title', 'Paid leave')} – paid leave",
+                       "start_dt": start, "end_dt": start + timedelta(days=1),
+                       "colorId": cfg["color_id"], "description": "\n".join(desc)})
     for m in meetings:
         if m["where"] == "in shift":
             continue
@@ -405,13 +439,16 @@ def main(path):
             e["hold"] = "; ".join(held)
     events.sort(key=lambda e: e["start_dt"])
 
-    path.with_suffix(".md").write_text(table(week, shifts, meetings, week_total, days_off, holds))
+    path.with_suffix(".md").write_text(table(week, shifts, meetings, week_total, days_off, holds, leave))
     path.with_suffix(".ics").write_text(ics([e for e in events if not e.get("hold")]))
     out = []
     for e in events:
+        fmt = "%Y-%m-%d" if e.get("all_day") else "%Y-%m-%dT%H:%M:%S"
         item = {"kind": e["kind"], "summary": e["summary"],
-                "start": f"{e['start_dt']:%Y-%m-%dT%H:%M:%S}", "end": f"{e['end_dt']:%Y-%m-%dT%H:%M:%S}",
+                "start": e["start_dt"].strftime(fmt), "end": e["end_dt"].strftime(fmt),
                 "colorId": e["colorId"], "location": CONFIG.get("location", ""), "description": e["description"]}
+        if e.get("all_day"):
+            item["allDay"] = True
         if e.get("hold"):
             item["hold"] = e["hold"]
         out.append(item)
