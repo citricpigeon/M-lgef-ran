@@ -10,6 +10,23 @@
   },
   "files": [
     {
+      "id": "15WDDSNhhoNMskMtQ9bfN5B5Nw5NiS4K6",
+      "title": "46637d1b-6db5-416a-bdfb-bd9b00b74b54.jpg",
+      "week": "2027-01-01",
+      "status": "calendared",
+      "created": "2026-12-29T12:30:31.180Z",
+      "events": {
+        "2027-01-01": "2qapu26lubpfkmbm2i0sdvl8ng",
+        "2027-01-02": "0qqpm7aatarm37s7k625sqgsb8",
+        "2027-01-03": "q2hsr642kvbre3641sbevc6goo",
+        "2027-01-04-dayoff": "924egiftgdrg7i42n5rq31dhp0",
+        "2027-01-05": "l9fpfjn0n474neqgago1hvoluk",
+        "2027-01-06-dayoff": "9v3nhk947fqubi3v980ntvvvis",
+        "2027-01-07-dayoff": "cvm7su3lai4mktbgvqd8nqkca8"
+      },
+      "note": "Header prints OCT 2026 but follows on from w/c 25 Dec, so 1-7 Jan 2027 (scheduled run). Name printed 'William'. Box 'eeaao cls' Fri-Sun as day notes. No '+', no staff meetings. Week total 31h 30m"
+    },
+    {
       "id": "13Q2uTrMmxHHTPkfUZHnbctrxA4Pre2Sv",
       "title": "441a4056-3436-4fbc-874a-06d028d430cf.jpg",
       "week": "2026-12-25",

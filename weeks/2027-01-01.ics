@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//rota-calendar//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270101T1730-shift-rota-calendar@will
+DTSTAMP:20261229T173835Z
+DTSTART;TZID=Europe/London:20270101T173000
+DTEND;TZID=Europe/London:20270101T230000
+SUMMARY:Picture House shift – Bar
+DESCRIPTION:You: 17:30–23:00 (5h 30m) · week total 31h 30m\nToday: EEAAO closes Box\n\nDM: Richard 08:30–16:30 → Danny 15:00–23:00\n\nOPENING bar (start 07:00–10:30)\n• Beth 09:00–17:30\n• Giovine 10:30–17:00\n• Jake 10:30–19:30\n\nMID\n• Jessica 12:00–20:00\n\nCLOSING bar (start 14:00 or later)\n• Kieran 17:00–23:00\n\nAdded by rota-calendar.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102T1200-shift-rota-calendar@will
+DTSTAMP:20261229T173835Z
+DTSTART;TZID=Europe/London:20270102T120000
+DTEND;TZID=Europe/London:20270102T210000
+SUMMARY:Picture House shift – Bar
+DESCRIPTION:You: 12:00–21:00 (9h 00m) · week total 31h 30m\nToday: EEAAO closes Box\n\nDM: Richard 08:30–16:30 → Danny 15:00–23:00\n\nOPENING bar (start 07:00–10:30)\n• Beth 09:30–17:30\n• Louis 10:30–17:00\n• Jack 10:30–19:30\n\nCLOSING bar (start 14:00 or later)\n• Giovine 17:00–23:00\n• Louise 17:30–23:00\n\nAdded by rota-calendar.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103T1200-shift-rota-calendar@will
+DTSTAMP:20261229T173835Z
+DTSTART;TZID=Europe/London:20270103T120000
+DTEND;TZID=Europe/London:20270103T203000
+SUMMARY:Picture House shift – Bar
+DESCRIPTION:You: 12:00–20:30 (8h 30m) · week total 31h 30m\nToday: EEAAO closes Box\n\nDM: Lila 08:30–16:30 → Danny 14:30–22:30\n\nOPENING bar (start 07:00–10:30)\n• Jack 08:30–16:30 (BL – beer lines)\n• Lottie 08:30–16:00 (SR – stock rotate)\n• Louis 10:30–18:00\n\nCLOSING bar (start 14:00 or later)\n• Myles 16:00–22:00\n• Grace 16:30–22:00\n\nAdded by rota-calendar.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104T1200-dayoff-rota-calendar@will
+DTSTAMP:20261229T173835Z
+DTSTART;TZID=Europe/London:20270104T120000
+DTEND;TZID=Europe/London:20270104T130000
+SUMMARY:Day off – who's in
+DESCRIPTION:Day off. This isn't a shift and isn't counted in your hours.\n\nDM: Lila/Karl 08:30–16:30 → Danny 14:45–22:45\n\nOPENING bar (start 07:00–10:30)\n• Jack 08:30–16:30 (DC – deep clean)\n• Jessica 08:30–16:00 (DC – deep clean)\n• Lousie 10:30–19:00\n\nMID\n• Ben 12:00–20:30\n\nCLOSING bar (start 14:00 or later)\n• Anna 16:00–22:00\n• Louis 16:30–22:00\n\nELSEWHERE IN THE BUILDING\nAdmin\n• Cath\nUsher\n• Ant 10:00–18:00\n• Jake 18:00–22:45\nBox\n• Lottie 10:00–16:00\n• Myles 16:00–20:30\n\nAdded by rota-calendar.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105T1200-shift-rota-calendar@will
+DTSTAMP:20261229T173835Z
+DTSTART;TZID=Europe/London:20270105T120000
+DTEND;TZID=Europe/London:20270105T203000
+SUMMARY:Picture House shift – Bar
+DESCRIPTION:You: 12:00–20:30 (8h 30m) · week total 31h 30m\n\nDM: Karl 08:30–16:30 → Lila 14:45–22:45\n\nOPENING bar (start 07:00–10:30)\n• Ben 08:30–16:30 (DC – deep clean)\n• Jessica 08:30–14:00 (DC – deep clean)\n• Lottie 10:30–18:00\n\nCLOSING bar (start 14:00 or later)\n• Jack 14:00–22:00\n• Louis 16:30–22:00\n\nAdded by rota-calendar.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106T1200-dayoff-rota-calendar@will
+DTSTAMP:20261229T173835Z
+DTSTART;TZID=Europe/London:20270106T120000
+DTEND;TZID=Europe/London:20270106T130000
+SUMMARY:Day off – who's in
+DESCRIPTION:Day off. This isn't a shift and isn't counted in your hours.\n\nDM: Karl 08:30–16:30 → Lila 14:45–22:45\n\nOPENING bar (start 07:00–10:30)\n• Rich 09:30–17:30\n• Giovine 10:30–15:00\n• Olivia 10:30–18:00\n\nMID\n• Grace 12:00–20:30\n\nCLOSING bar (start 14:00 or later)\n• Jack 15:00–22:00\n• Jessica 17:30–22:00\n\nELSEWHERE IN THE BUILDING\nAdmin\n• Cath\nUsher\n• Ant 10:00–18:00\n• Jake 18:00–22:45\nBox\n• Nigel 10:00–16:00\n• Beth 16:00–20:30\n\nAdded by rota-calendar.
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107T1200-dayoff-rota-calendar@will
+DTSTAMP:20261229T173835Z
+DTSTART;TZID=Europe/London:20270107T120000
+DTEND;TZID=Europe/London:20270107T130000
+SUMMARY:Day off – who's in
+DESCRIPTION:Day off. This isn't a shift and isn't counted in your hours.\n\nDM: Karl 07:30–15:30 → Danny 14:45–22:45\n\nOPENING bar (start 07:00–10:30)\n• Rich 08:30–16:30\n• Anna 10:30–15:00\n• Olivia 10:30–19:00\n\nMID\n• Ben 12:00–20:30\n\nCLOSING bar (start 14:00 or later)\n• Beth 15:00–22:00\n• Jessica 16:30–22:00\n\nELSEWHERE IN THE BUILDING\nAdmin\n• Cath\nUsher\n• Ant 10:00–18:00\n• Jake 18:00–22:45\nBox\n• Nigel 10:00–16:00\n• Grace 16:00–20:30\n\nAdded by rota-calendar.
+END:VEVENT
+END:VCALENDAR
